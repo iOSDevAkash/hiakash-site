@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I Cancelled My AI Coding Subscription. Xcode 26 and One Free Trick Is All I Use Now | HiAkash</title>
+  <meta name="description" content="Apple has taken a huge leap with Xcode 26 by bringing Apple Intelligence directly into the IDE. Instead of switching between your browser…" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:title" content="I Cancelled My AI Coding Subscription. Xcode 26 and One Free Trick Is All I Use Now" />
+  <meta property="og:description" content="Apple has taken a huge leap with Xcode 26 by bringing Apple Intelligence directly into the IDE. Instead of switching between your browser…" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iosdevakash.github.io/hiakash-site/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html" />
+  <meta property="og:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="I Cancelled My AI Coding Subscription. Xcode 26 and One Free Trick Is All I Use Now" />
+  <meta name="twitter:description" content="Apple has taken a huge leap with Xcode 26 by bringing Apple Intelligence directly into the IDE. Instead of switching between your browser…" />
+  <meta name="twitter:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="canonical" href="https://iosdevakash.github.io/hiakash-site/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../index.html#about">About</a>
+        <a class="nav-link" href="../services.html">Services</a>
+        <a class="nav-link" href="../case-studies.html">Case Studies</a>
+        <a class="nav-link" href="../blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="../resume.html">Resume</a>
+        <a class="nav-link" href="../policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="../index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="../index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="../index.html#about">About</a></li>
+          <li><a class="mobile-nav-link" href="../services.html">Services</a></li>
+          <li><a class="mobile-nav-link" href="../case-studies.html">Case Studies</a></li>
+          <li><a class="mobile-nav-link" href="../blog.html" aria-current="page">Blog</a></li>
+          <li><a class="mobile-nav-link" href="../resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="../policy.html">App Support &amp; Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="section">
+      <div class="container article-wrap">
+        <a class="btn btn-outline btn-sm" href="../blog.html">&larr; All posts</a>
+        <h1 class="hero-title article-title">I Cancelled My AI Coding Subscription. Xcode 26 and One Free Trick Is All I Use Now</h1>
+        <p class="hero-lead">Apple has taken a huge leap with Xcode 26 by bringing Apple Intelligence directly into the IDE. Instead of switching between your browser…</p>
+        <p class="post-date article-date">Jun 29, 2026</p>
+        <div class="article-body">
+<p>Apple has taken a huge leap with <strong>Xcode 26</strong> by bringing <strong>Apple Intelligence</strong> directly into the IDE. Instead of switching between your browser and ChatGPT, you can now ask coding questions, generate code, explain complex logic, refactor functions, and write documentation — all without leaving Xcode.</p>
+<blockquote><p>💡 N<strong>ot a Medium Member? </strong>You can read this entire article for free using my F<a href="stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html">riend Link.</a></p></blockquote>
+<p>While Apple officially supports providers like ChatGPT and Claude, there’s something even more exciting.</p>
+<p><strong>You can connect Xcode to OpenRouter and access hundreds of AI models — including many completely free ones.</strong></p>
+<p>This means you aren’t limited to a single provider or forced into expensive monthly subscriptions.</p>
+<p>Let’s set it up.</p>
+<figure><img src="../assets/blog/c5a309d8d573-01.png" alt="" loading="lazy" /></figure>
+<h2>What is OpenRouter?</h2>
+<p>OpenRouter provides a unified API that gives developers access to hundreds of large language models from providers such as:</p>
+<ul>
+<li>Anthropic</li>
+<li>Google</li>
+<li>Meta</li>
+<li>OpenAI</li>
+<li>Mistral</li>
+<li>DeepSeek</li>
+<li>Qwen</li>
+<li>and many more</li>
+</ul>
+<p>Since Xcode 26 supports any provider implementing the standard Chat Completions API, OpenRouter integrates seamlessly with Apple’s new AI features.</p>
+<h2>Prerequisites</h2>
+<p>Before configuring Xcode, make sure you’re running:</p>
+<ul>
+<li>macOS Tahoe 26 Beta (or later)</li>
+<li>Xcode 26 Beta 4 (or later)</li>
+<li>Apple Intelligence enabled</li>
+</ul>
+<p>To enable Apple Intelligence:</p>
+<p><strong>System Settings → Apple Intelligence &amp; Siri → Turn On</strong></p>
+<p>These AI capabilities are currently available only in Apple’s beta releases.</p>
+<h2>Step 1 — Create an OpenRouter Account</h2>
+<p>Create a free account using the OpenRouter Quick Start page.</p>
+<p>After signing in:</p>
+<ol>
+<li>Open <strong>API Keys</strong></li>
+<li>Generate a new API key</li>
+</ol>
+<p>Your key will look similar to:</p>
+<pre><code>sk-or-v1-xxxxxxxxxxxxxxxxxxxxxxxx</code></pre>
+<p>Keep this key safe.</p>
+<h2>Step 2 — Open Xcode Intelligence Settings</h2>
+<p>In Xcode:</p>
+<pre><code>Xcode
+    ↓
+Settings
+    ↓
+Intelligence</code></pre>
+<p>At the bottom of the page click:</p>
+<p><strong>Add Chat Provider</strong></p>
+<p>Choose:</p>
+<p><strong>Internet Hosted</strong></p>
+<h2>Step 3 — Configure OpenRouter</h2>
+<p>Enter the following configuration exactly as shown.</p>
+<p>FieldValueURLhttps://openrouter.ai/api</p>
+<p>API Key Header</p>
+<p>API Key YOUR_API_KEY</p>
+<p>DescriptionOpenRouter</p>
+<figure><img src="../assets/blog/c5a309d8d573-02.png" alt="" loading="lazy" /></figure>
+<blockquote><p><strong>Important:</strong> Do <strong>not</strong> append /v1 to the URL.</p></blockquote>
+<blockquote><p>Xcode automatically adds the required API version internally.</p></blockquote>
+<p>Click <strong>Add</strong>.</p>
+<p>That’s it.</p>
+<figure><img src="../assets/blog/c5a309d8d573-03.png" alt="" loading="lazy" /></figure>
+<h2>Step 4 — Choose Your AI Model</h2>
+<p>After adding OpenRouter, select it from the provider list.</p>
+<p>You’ll now see access to hundreds of available models.</p>
+<p>Some excellent free options frequently available include:</p>
+<ul>
+<li>Google Gemini Flash</li>
+<li>Meta Llama</li>
+<li>DeepSeek</li>
+<li>Qwen</li>
+<li>Mistral Small</li>
+</ul>
+<p>Since the catalog is extensive and changes regularly, it’s a good idea to bookmark your favorite models on the OpenRouter website. Those bookmarked models automatically appear at the top of Xcode’s model picker, making them much easier to access.</p>
+<figure><img src="../assets/blog/c5a309d8d573-04.png" alt="" loading="lazy" /></figure>
+<h2>Start Coding</h2>
+<p>Once everything is configured, open the built-in AI chat in Xcode.</p>
+<p>You can now use your selected OpenRouter model for tasks such as:</p>
+<ul>
+<li>Explaining unfamiliar code</li>
+<li>Generating Swift or SwiftUI code</li>
+<li>Refactoring existing implementations</li>
+<li>Writing unit tests</li>
+<li>Creating documentation</li>
+<li>Debugging compiler errors</li>
+<li>Learning new APIs</li>
+<li>Brainstorming architecture ideas</li>
+</ul>
+<p>Because the integration is native, you stay inside Xcode throughout your workflow.</p>
+<h2>Why Use OpenRouter?</h2>
+<p>Using OpenRouter gives you several advantages:</p>
+<ul>
+<li>Access to hundreds of AI models through a single integration</li>
+<li>Freedom to switch between providers without changing your Xcode setup</li>
+<li>A large selection of free models for everyday development</li>
+<li>No need to commit to a single AI subscription</li>
+<li>A future-proof setup as new models become available</li>
+</ul>
+<p>Instead of being tied to one vendor, you can experiment with the latest models and choose the one that best fits your workflow.</p>
+<h2>Enjoyed this guide? Let’s connect!</h2>
+<p><strong>If this worked for you, please give it a few claps and follow me here on Medium!</strong> Tomorrow, I’ll be dropping a brand-new guide on <strong>how to use Claude Code completely for free</strong>, so make sure you’re following along so you don’t miss it.</p>
+<p><strong>Running into any issues?</strong> Drop a comment below with any errors or questions you face during the setup, and I’ll do my best to help you debug them!</p>
+<p>Happy coding! 💻✨</p>
+<h2>Final Thoughts</h2>
+<p>Apple’s new Intelligence integration makes Xcode feel like a modern AI-powered development environment.</p>
+<p>By connecting OpenRouter, you unlock access to a massive ecosystem of language models — including many that are free to use — while continuing to work entirely within Xcode.</p>
+<p>If you’re already using Xcode 26, this is one of the easiest upgrades you can make to your development workflow.</p>
+<p>Happy coding! 🚀</p>
+<p>— -</p>
+<p>Resources</p>
+<p>Apple Documentation</p>
+<p>- Writing Code with Intelligence in Xcode
+ <a href="https://developer.apple.com/documentation/xcode/writing-code-with-intelligence-in-xcode" target="_blank" rel="noopener noreferrer">https://developer.apple.com/documentation/xcode/writing-code-with-intelligence-in-xcode</a></p>
+<p>- Setting Up Coding Intelligence
+ <a href="https://developer.apple.com/documentation/xcode/setting-up-coding-intelligence" target="_blank" rel="noopener noreferrer">https://developer.apple.com/documentation/xcode/setting-up-coding-intelligence</a></p>
+<p>- What’s New in Xcode 26 (WWDC25)
+ <a href="https://developer.apple.com/videos/play/wwdc2025/247/" target="_blank" rel="noopener noreferrer">https://developer.apple.com/videos/play/wwdc2025/247/</a></p>
+<p>— -</p>
+<p>OpenRouter</p>
+<p>- OpenRouter Xcode Integration Guide
+ <a href="https://openrouter.ai/docs/guides/community/xcode" target="_blank" rel="noopener noreferrer">https://openrouter.ai/docs/guides/community/xcode</a></p>
+<p>- OpenRouter Quick Start
+ <a href="https://openrouter.ai/docs/quickstart" target="_blank" rel="noopener noreferrer">https://openrouter.ai/docs/quickstart</a></p>
+<p>- Browse Available Models
+ <a href="https://openrouter.ai/models" target="_blank" rel="noopener noreferrer">https://openrouter.ai/models</a></p>
+<p>- API Keys
+ <a href="https://openrouter.ai/settings/keys" target="_blank" rel="noopener noreferrer">https://openrouter.ai/settings/keys</a></p>
+<p>— -</p>
+        </div>
+        <p class="article-foot"><a class="card-link" href="../blog.html">&larr; All posts</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:ayshindhe@gmail.com" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#profile">About</a></li>
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../case-studies.html">Case Studies</a></li>
+            <li><a href="../blog.html">Blog &amp; Creative</a></li>
+            <li><a href="../feed.xml">RSS Feed</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="../resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Inside iOS Interviews</h3>
+          <ul class="footer-links">
+            <li><a href="../support-url.html">Support URL</a></li>
+            <li><a href="../policy.html#faq">FAQ</a></li>
+            <li><a href="../policy.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="../policy.html">Privacy Policy</a>
+          <a href="../support-url.html">App Support</a>
+          <a href="mailto:ayshindhe@gmail.com">ayshindhe@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

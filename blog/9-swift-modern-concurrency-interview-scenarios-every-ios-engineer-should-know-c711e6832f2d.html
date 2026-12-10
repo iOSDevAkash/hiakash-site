@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>9 Swift Modern Concurrency Interview Scenarios Every iOS Engineer Should Know | HiAkash</title>
+  <meta name="description" content="Nine real iOS interview scenarios — explained using a school, not a textbook." />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:title" content="9 Swift Modern Concurrency Interview Scenarios Every iOS Engineer Should Know" />
+  <meta property="og:description" content="Nine real iOS interview scenarios — explained using a school, not a textbook." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iosdevakash.github.io/hiakash-site/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html" />
+  <meta property="og:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="9 Swift Modern Concurrency Interview Scenarios Every iOS Engineer Should Know" />
+  <meta name="twitter:description" content="Nine real iOS interview scenarios — explained using a school, not a textbook." />
+  <meta name="twitter:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="canonical" href="https://iosdevakash.github.io/hiakash-site/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../index.html#about">About</a>
+        <a class="nav-link" href="../services.html">Services</a>
+        <a class="nav-link" href="../case-studies.html">Case Studies</a>
+        <a class="nav-link" href="../blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="../resume.html">Resume</a>
+        <a class="nav-link" href="../policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="../index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="../index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="../index.html#about">About</a></li>
+          <li><a class="mobile-nav-link" href="../services.html">Services</a></li>
+          <li><a class="mobile-nav-link" href="../case-studies.html">Case Studies</a></li>
+          <li><a class="mobile-nav-link" href="../blog.html" aria-current="page">Blog</a></li>
+          <li><a class="mobile-nav-link" href="../resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="../policy.html">App Support &amp; Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="section">
+      <div class="container article-wrap">
+        <a class="btn btn-outline btn-sm" href="../blog.html">&larr; All posts</a>
+        <h1 class="hero-title article-title">9 Swift Modern Concurrency Interview Scenarios Every iOS Engineer Should Know</h1>
+        <p class="hero-lead">Nine real iOS interview scenarios — explained using a school, not a textbook.</p>
+        <p class="post-date article-date">Jun 9, 2026</p>
+        <div class="article-body">
+<p>You’re in the interview.</p>
+<p>The question lands:</p>
+<blockquote><p><strong>“Walk me through how you’d handle concurrent network calls on a product screen.”</strong></p></blockquote>
+<p>You know async/await exists. You've watched the WWDC sessions. Maybe you've even shipped features using it.</p>
+<p>But then your brain freezes.</p>
+<p>Wait — is this async let or TaskGroup?
+What happens if the user leaves the screen halfway through?
+What if one API fails but the rest succeed?
+What if two tasks mutate the same cache?</p>
+<p>That gap — between recognising concurrency concepts and actually reasoning through them — is where most interviews are won or lost.</p>
+<p>And instead of using the same old “restaurant kitchen” analogy, let’s use something you already understand intuitively:</p>
+<p>A school.</p>
+<blockquote><p><strong>Concurrency isn’t magic. It’s what a good teacher does when 30 students need help at the same time.</strong></p></blockquote>
+<p>Before we jump into interview scenarios, let’s lock in the core vocabulary.</p>
+<h2>The Glossary — One Classroom, Eight Concepts</h2>
+<p>Imagine a single teacher — Ms. Nair — managing a classroom of 30 students.</p>
+<p>Every student can raise their hand at any time.</p>
+<p>This classroom is your app.
+Ms. Nair is your CPU.</p>
+<h2>Concurrency</h2>
+<p>Ms. Nair rapidly switches between students.</p>
+<p>She helps Priya for 10 seconds, Rahul for 15, then goes back to Priya.</p>
+<p>To the students,<strong> it feels simultaneous</strong> — even though she’s <strong>only helping one student at any given instant.</strong></p>
+<h2>In code</h2>
+<p>Your app loads feeds, animates buttons, processes notifications, and fetches data seemingly “at the same time” by rapidly switching execution contexts.</p>
+<p>Concurrency is about <strong>coordination</strong>.</p>
+<p>Not necessarily simultaneous execution.</p>
+<h2>Parallelism</h2>
+<p>The school hires another teacher.</p>
+<p><strong>Now two students are being helped at the exact same moment.</strong></p>
+<p>That’s parallelism.</p>
+<h2>In code</h2>
+<p>On a multi-core iPhone, two threads can literally execute simultaneously on different CPU cores.</p>
+<p>Parallelism is about <strong>simultaneous execution</strong>.</p>
+<p>Concurrency is about <strong>managing multiple tasks efficiently</strong>.</p>
+<p>They’re related — but not the same thing.</p>
+<h2>Synchronous Work</h2>
+<p>Rahul asks a difficult maths question.</p>
+<p>Ms. Nair stands beside him until he completely finishes.</p>
+<p>Meanwhile, the rest of the class waits helplessly.</p>
+<p>Everything is blocked.</p>
+<h2>In code</h2>
+<p>A synchronous network call blocks the main thread.</p>
+<p>Your UI freezes.</p>
+<p>No scrolling.
+No taps.
+No animations.</p>
+<h2>Asynchronous Work</h2>
+<p>Instead, Ms. Nair gives Rahul a worksheet and says:</p>
+<blockquote><p><strong>“Work on this and call me when you’re stuck.”</strong></p></blockquote>
+<p>Now she can help other students while Rahul works independently.</p>
+<h2>In code</h2>
+<p>An async network request sends work away and frees the thread immediately.</p>
+<p>When the response arrives, execution resumes.</p>
+<p>The thread stays productive instead of waiting.</p>
+<h2>Thread</h2>
+<p>Think of a thread as a teacher.</p>
+<p>Your app has one especially important teacher:</p>
+<p>The <strong>main thread</strong>.</p>
+<p>That’s the teacher responsible for everything the user sees:</p>
+<ul>
+<li>Drawing UI</li>
+<li>Handling taps</li>
+<li>Animating transitions</li>
+</ul>
+<p>Background threads are support staff doing prep work elsewhere.</p>
+<h2>Critical rule</h2>
+<p>Never make the main teacher grade 500 papers in front of the class.</p>
+<p>That’s your app freezing while parsing JSON on the main thread.</p>
+<h2>Race Condition</h2>
+<p><strong>Two teachers walk to the whiteboard simultaneously.</strong></p>
+<p>Both read the current homework assignment.</p>
+<p>Both modify it.</p>
+<p><strong>One accidentally overwrites the other.</strong></p>
+<p><strong>Now the board contains nonsense.</strong></p>
+<h2>In code</h2>
+<blockquote><p><strong>Two threads read the same shared value simultaneously, modify it independently, and one update gets lost.</strong></p></blockquote>
+<p>These bugs are terrifying because they:</p>
+<ul>
+<li>happen randomly</li>
+<li>disappear under debugging</li>
+<li>reappear in production</li>
+</ul>
+<h2>Actor</h2>
+<p>The school installs a single attendance register guarded by a bouncer.</p>
+<p>Only one teacher may write at a time.</p>
+<p>Everyone else waits.</p>
+<p>The register stays consistent.</p>
+<h2>In code</h2>
+<p>A Swift actor serializes access to mutable state.</p>
+<p>No race conditions.</p>
+<p>And unlike manual locking, the compiler helps enforce correctness.</p>
+<h2>Cancellation</h2>
+<p>Ms. Nair begins writing a long lesson on the board.</p>
+<p>Suddenly:</p>
+<p>Fire alarm.</p>
+<p>She stops immediately.</p>
+<p>No need to finish work nobody will ever read.</p>
+<h2>In code</h2>
+<p>When a user leaves a screen, in-flight tasks should stop too.</p>
+<p>Swift cancellation is <strong>cooperative</strong>:</p>
+<ul>
+<li>the task receives a cancellation signal</li>
+<li>the task decides whether to stop</li>
+</ul>
+<p>Cancellation is not force-killing.</p>
+<p>It’s coordinated shutdown.</p>
+<h2>Structured Concurrency</h2>
+<p>This is the concept many candidates forget to mention in interviews.</p>
+<p>Swift tasks form a hierarchy.</p>
+<p>Parent tasks own child tasks.</p>
+<p>When the parent is cancelled:</p>
+<ul>
+<li>child tasks are cancelled automatically</li>
+<li>resources are cleaned up</li>
+<li>orphaned background work doesn’t survive accidentally</li>
+</ul>
+<p>This is called <strong>structured concurrency</strong>.</p>
+<p>And it’s one of Swift’s biggest improvements over old-school GCD.</p>
+<p>Good.</p>
+<p>Now let’s get into the real interview scenarios.</p>
+<p>Each one mirrors an actual concurrency interview question you’ll likely face as an iOS engineer.</p>
+<p>For every scenario we’ll cover:</p>
+<ul>
+<li>the analogy</li>
+<li>the architectural reasoning</li>
+<li>the Swift implementation</li>
+<li>the interviewer follow-up questions</li>
+<li>the tradeoffs</li>
+</ul>
+<h2>Scenario 01 · Sequential Dependencies</h2>
+<h2>The Student Who Needs Three Approvals</h2>
+<p>Aditya wants permission for a school trip.</p>
+<p>The process is painfully sequential:</p>
+<ol>
+<li>Get class teacher approval</li>
+<li>Take that signed form to the principal</li>
+<li>Take the principal’s stamp to the office</li>
+</ol>
+<p>Each step depends on the previous step’s output.</p>
+<p>You cannot parallelise this.</p>
+<p>This is your chained API problem.</p>
+<p>Examples:</p>
+<ul>
+<li>fetch user</li>
+<li>use user ID to fetch subscription</li>
+<li>use subscription tier to fetch features</li>
+</ul>
+<h2>The Core Insight</h2>
+<p>Sequential dependencies are not a performance bug.</p>
+<p>They’re a data dependency.</p>
+<p>The goal isn’t to eliminate waiting.</p>
+<p>The goal is to make waiting efficient.</p>
+<p>That’s exactly what async/await does.</p>
+<blockquote><p><strong>Every await suspends the task instead of blocking the thread.</strong></p></blockquote>
+<pre><code>func loadDashboard() async throws -&gt; Dashboard {
+    let user         = try await fetchUser()
+    let subscription = try await fetchSubscription(userId: user.id)
+    let features     = try await fetchFeatures(tier: subscription.tier)
+    return Dashboard(user: user, features: features)
+}
+</code></pre>
+<h2>Interview Follow-Up</h2>
+<h2>Q. What happens if step 2 fails?</h2>
+<p>The error propagates immediately.</p>
+<p>Execution exits the function.</p>
+<p>Step 3 never runs.</p>
+<p>Structured concurrency ensures cleanup happens automatically.</p>
+<h2>Q. How would you show loading progress?</h2>
+<p>Update UI state between awaits:</p>
+<pre><code>loadingStep = .fetchingUser
+loadingStep = .fetchingSubscription</code></pre>
+<p>Because the task is suspended — not blocking — the UI remains responsive.</p>
+<h2>Scenario 02 · Parallel Work</h2>
+<h2>Three Teachers Marking Papers Simultaneously</h2>
+<p>A student’s report card requires:</p>
+<ul>
+<li>Maths marks</li>
+<li>English marks</li>
+<li>Science marks</li>
+</ul>
+<p>Different teachers own each subject.</p>
+<p>Waiting for one before asking the next makes no sense.</p>
+<p>Ask all simultaneously.</p>
+<p>This is your product screen:</p>
+<ul>
+<li>product details</li>
+<li>review</li>
+<li>recommendations</li>
+</ul>
+<p>Independent requests.</p>
+<p>Perfect candidate for async let.</p>
+<pre><code>func loadProductScreen(id: String) async throws -&gt; ProductScreen {
+    async let product = fetchProduct(id: id)
+    async let reviews = fetchReviews(productId: id)
+    async let related = fetchRelated(productId: id)
+    return try await ProductScreen(
+        product: product,
+        reviews: reviews,
+        related: related
+    )
+}</code></pre>
+<h2>Important Interview Detail Most People Miss</h2>
+<p>async let child tasks are automatically awaited before scope exit.</p>
+<p>You cannot accidentally leak them.</p>
+<p>That’s structured concurrency again.</p>
+<h2>Interview Follow-Up</h2>
+<h2>Q. When should you NOT use async let?</h2>
+<p>When the number of tasks is dynamic.</p>
+<p>If you’re looping over 50 IDs:</p>
+<p>Use TaskGroup.</p>
+<h2>Q. What if only reviews fail?</h2>
+<p>Use selective failure handling:</p>
+<pre><code>async let reviews = try? fetchReviews(productId: id)</code></pre>
+<p>Now the screen can still render partial data.</p>
+<h2>Scenario 03 · Dynamic Parallelism</h2>
+<h2>The School Library’s Three-Book Rule</h2>
+<p>The librarian has 40 books to shelve.</p>
+<p>Doing them one by one is too slow.</p>
+<p>Doing all 40 simultaneously is chaos.</p>
+<p>So the school allows only 3 students at the shelves simultaneously.</p>
+<p>This is throttled concurrency.</p>
+<p>Classic upload problem.</p>
+<pre><code>func uploadPhotos(ids: [String]) async throws {
+    try await withThrowingTaskGroup(of: Void.self) { group in
+        var active = 0
+        var index = 0
+while index &lt; ids.count || active &gt; 0 {
+            while active &lt; 3 &amp;&amp; index &lt; ids.count {
+                let id = ids[index]
+                group.addTask {
+                    try await uploadPhoto(id: id)
+                }
+                active += 1
+                index += 1
+            }
+            try await group.next()
+            active -= 1
+        }
+    }
+}</code></pre>
+<h2>Interview Follow-Up</h2>
+<h2>Q. Why not fire all uploads simultaneously?</h2>
+<p>Because concurrency without limits becomes resource contention.</p>
+<p>You can overwhelm:</p>
+<ul>
+<li>memory</li>
+<li>bandwidth</li>
+<li>server limits</li>
+<li>battery</li>
+</ul>
+<p>Good engineers throttle intentionally.</p>
+<h2>Scenario 04 · Debouncing &amp; Cancellation</h2>
+<h2>The Student Who Keeps Changing Essay Topics</h2>
+<p>Sneha starts writing about climate change.</p>
+<p>Then space.</p>
+<p>Then robotics.</p>
+<p>A patient teacher waits a few seconds before helping.</p>
+<p>That’s debounce.</p>
+<p>This is your search bar problem.</p>
+<p>Without cancellation:</p>
+<ul>
+<li>stale requests continue running</li>
+<li>results arrive out of order</li>
+<li>old data overwrites new UI</li>
+</ul>
+<pre><code>var searchTask: Task&lt;Void, Never&gt;?
+func onSearchChanged(query: String) {
+    searchTask?.cancel()
+    searchTask = Task {
+        try? await Task.sleep(for: .milliseconds(300))
+        guard !Task.isCancelled else { return }
+        let results = try? await search(query: query)
+        await updateUI(results)
+    }
+}</code></pre>
+<h2>Important Interview Insight</h2>
+<p>Cancellation in Swift is cooperative.</p>
+<p>Cancelling a task does NOT instantly terminate execution.</p>
+<p>The task must:</p>
+<ul>
+<li>check cancellation</li>
+<li>react to cancellation</li>
+<li>stop voluntarily</li>
+</ul>
+<p>That’s why Task.isCancelled matters.</p>
+<h2>Scenario 05 · Parent Task Ownership</h2>
+<h2>The Caretaker Who Stops When the Fire Alarm Rings</h2>
+<p>A caretaker is locking classrooms after school.</p>
+<p>Fire alarm triggers.</p>
+<p>He stops immediately.</p>
+<p>No point finishing abandoned work.</p>
+<p>This is background sync ownership.</p>
+<pre><code>class SyncManager {
+    private var syncTask: Task&lt;Void, Never&gt;?
+    func startSync() {
+        syncTask = Task {
+            await withTaskGroup(of: Void.self) { group in
+                for batch in pendingBatches {
+                    group.addTask {
+                        guard !Task.isCancelled else { return }
+                        try? await syncBatch(batch)
+                    }
+                }
+            }
+        }
+    }
+    func stopSync() {
+        syncTask?.cancel()
+    }
+}</code></pre>
+<h2>Interview Follow-Up</h2>
+<h2>Q. Why is parent ownership important?</h2>
+<p>Without ownership:</p>
+<ul>
+<li>tasks outlive screens</li>
+<li>memory leaks happen</li>
+<li>network requests survive navigation</li>
+<li>stale state updates crash apps</li>
+</ul>
+<p>Ownership gives lifecycle control.</p>
+<h2>Scenario 06 · Actors &amp; Shared State</h2>
+<h2>The Single Attendance Register</h2>
+<p>Every teacher shares one attendance register.</p>
+<p>Only one teacher can modify it at a time.</p>
+<p>That’s your actor.</p>
+<pre><code>actor AvatarCache {
+    private var cache: [String: UIImage] = [:]
+    private var inFlight: [String: Task&lt;UIImage, Error&gt;] = [:]
+
+func avatar(for userId: String) async throws -&gt; UIImage {
+        if let cached = cache[userId] {
+            return cached
+        }
+        if let existing = inFlight[userId] {
+            return try await existing.value
+        }
+        let task = Task {
+            try await downloadAvatar(userId)
+        }
+        inFlight[userId] = task
+        let image = try await task.value
+        cache[userId] = image
+        inFlight.removeValue(forKey: userId)
+        return image
+    }
+}</code></pre>
+<h2>Critical Interview Topic: Reentrancy</h2>
+<p>Most candidates stop at:</p>
+<blockquote><p>“Actors prevent race conditions.”</p></blockquote>
+<p>Strong candidates continue:</p>
+<blockquote><p>“Actors are reentrant.”</p></blockquote>
+<p>Meaning:</p>
+<p>While an actor is suspended at an await, other tasks may enter and mutate actor state before execution resumes.</p>
+<p>That means assumptions made before an await may no longer be true afterward.</p>
+<p>Always re-check invariants after suspension points.</p>
+<h2>Scenario 07 · MainActor</h2>
+<h2>Don’t Make the Headteacher Grade Papers</h2>
+<p>The headteacher runs the school.</p>
+<p>You don’t give her 300 essays to grade during office hours.</p>
+<p>That’s your main thread.</p>
+<p>Heavy CPU work should leave the main actor.</p>
+<pre><code>@MainActor
+class FeedViewModel: ObservableObject {
+@Published var items: [FeedItem] = []
+    @Published var isLoading = false
+    func loadFeed() {
+        isLoading = true
+        Task {
+            let raw = try await fetchRawFeed()
+            let parsed = await Task.detached {
+                parseAndSort(raw)
+            }.value
+            self.items = parsed
+            self.isLoading = false
+        }
+    }
+}</code></pre>
+<h2>Interview Follow-Up</h2>
+<h2>Q. Why not use plain Task {}?</h2>
+<p>Because normal Task inherits actor context.</p>
+<p>Inside @MainActor, a normal task still runs on the main actor.</p>
+<p>Task.detached explicitly escapes that context.</p>
+<h2>Scenario 08 · Partial Failure</h2>
+<h2>The Report Card With Missing Grades</h2>
+<p>Two teachers are absent.</p>
+<p>Do you cancel the entire report card?</p>
+<p>No.</p>
+<p>You send available grades with notes about missing ones.</p>
+<p>This is partial failure architecture.</p>
+<pre><code>func loadDashboard(sources: [Source]) async -&gt; DashboardData {    
+  await withTaskGroup(of: Result&lt;SourceData, Error&gt;.self) { group in
+  for source in sources {
+            group.addTask {
+                do {
+                    return .success(try await fetchSource(source))
+                } catch {
+                    return .failure(error)
+                }
+            }
+        }
+        var results: [SourceData] = []
+        for await result in group {
+            if case .success(let data) = result {
+                results.append(data)
+            }
+        }
+        return DashboardData(sources: results)
+    }
+}</code></pre>
+<h2>Interview Insight</h2>
+<p>withThrowingTaskGroup = all-or-nothing</p>
+<p>TaskGroup&lt;Result&lt;T, Error&gt;&gt; = graceful degradation</p>
+<p>Knowing which one fits the product requirement is what senior engineers are expected to reason about.</p>
+<h2>Scenario 09 · Bridging Legacy APIs</h2>
+<h2>Translating the Old School Bell System</h2>
+<p>The old school communicates with bells.</p>
+<p>The new school uses digital notifications.</p>
+<p>You need a translator.</p>
+<p>This is converting delegate APIs into async streams.</p>
+<pre><code>func bluetoothDevices() -&gt; AsyncStream&lt;Device&gt; {
+ AsyncStream { continuation in
+        let delegate = BluetoothDelegate()
+        delegate.onDeviceFound = { device in
+            continuation.yield(device)
+        }
+        delegate.onScanStopped = {
+            continuation.finish()
+        }
+        continuation.onTermination = { _ in
+            delegate.stopScan()
+        }
+        sdk.startScan(delegate: delegate)
+    }
+}</code></pre>
+<p>Usage becomes beautifully modern:</p>
+<pre><code>for await device in bluetoothDevices() {
+    await updateUI(device)
+}</code></pre>
+<h2>Interview Follow-Up</h2>
+<h2>Q. When should you use AsyncStream?</h2>
+<p>When the delegate emits multiple values over time.</p>
+<p>Examples:</p>
+<ul>
+<li>Bluetooth scanning</li>
+<li>location updates</li>
+<li>websocket messages</li>
+</ul>
+<h2>Q. When should you use Continuations?</h2>
+<p>When the delegate returns exactly one value.</p>
+<p>Examples:</p>
+<ul>
+<li>login completion</li>
+<li>image picker result</li>
+<li>permission dialog response</li>
+</ul>
+<p>Rule:</p>
+<ul>
+<li>AsyncStream → many values</li>
+<li>Continuation → one value</li>
+</ul>
+<h2>The Whiteboard Cheat Sheet</h2>
+<figure><img src="../assets/blog/c711e6832f2d-01.png" alt="" loading="lazy" /></figure>
+<p>#Swift · #iOS Development · #Swift Concurrency · #Async #Await · #Actors · #TaskGroup · #Mobile Development · #iOS Interview · #SwiftUI · #UIKit</p>
+<p><strong>Want to stay updated whenever I drop a new guide?</strong> Click the <strong>Follow</strong> button at the top of this page or subscribe to email alerts so you never miss an execution-ready technical breakdown!</p>
+        </div>
+        <p class="article-foot"><a class="card-link" href="../blog.html">&larr; All posts</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:ayshindhe@gmail.com" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#profile">About</a></li>
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../case-studies.html">Case Studies</a></li>
+            <li><a href="../blog.html">Blog &amp; Creative</a></li>
+            <li><a href="../feed.xml">RSS Feed</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="../resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Inside iOS Interviews</h3>
+          <ul class="footer-links">
+            <li><a href="../support-url.html">Support URL</a></li>
+            <li><a href="../policy.html#faq">FAQ</a></li>
+            <li><a href="../policy.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="../policy.html">Privacy Policy</a>
+          <a href="../support-url.html">App Support</a>
+          <a href="mailto:ayshindhe@gmail.com">ayshindhe@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

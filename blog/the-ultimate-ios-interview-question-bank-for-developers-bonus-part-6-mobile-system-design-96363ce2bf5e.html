@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design) | HiAkash</title>
+  <meta name="description" content="The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:title" content="The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)" />
+  <meta property="og:description" content="The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html" />
+  <meta property="og:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)" />
+  <meta name="twitter:description" content="The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)" />
+  <meta name="twitter:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="canonical" href="https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../index.html#about">About</a>
+        <a class="nav-link" href="../services.html">Services</a>
+        <a class="nav-link" href="../case-studies.html">Case Studies</a>
+        <a class="nav-link" href="../blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="../resume.html">Resume</a>
+        <a class="nav-link" href="../policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="../index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="../index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="../index.html#about">About</a></li>
+          <li><a class="mobile-nav-link" href="../services.html">Services</a></li>
+          <li><a class="mobile-nav-link" href="../case-studies.html">Case Studies</a></li>
+          <li><a class="mobile-nav-link" href="../blog.html" aria-current="page">Blog</a></li>
+          <li><a class="mobile-nav-link" href="../resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="../policy.html">App Support &amp; Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="section">
+      <div class="container article-wrap">
+        <a class="btn btn-outline btn-sm" href="../blog.html">&larr; All posts</a>
+        <h1 class="hero-title article-title">The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)</h1>
+        
+        <p class="post-date article-date">May 29, 2026</p>
+        <div class="article-body">
+<h2>The Ultimate iOS Interview Question Bank for Swift Developers — Bonus Part 6</h2>
+<h2>AI-Assisted Development | Claude Code | GitHub Copilot | MCP | AI Workflows | Context Engineering | Agentic Coding</h2>
+<p>Modern iOS development is rapidly evolving beyond traditional coding.</p>
+<p>Senior iOS engineers are increasingly expected to understand:</p>
+<ul>
+<li>AI-assisted development workflows,</li>
+<li>context engineering,</li>
+<li>prompt orchestration,</li>
+<li>multi-agent systems,</li>
+<li>code generation limitations,</li>
+<li>token optimization,</li>
+<li>and safe integration of AI into production engineering workflows.</li>
+</ul>
+<p>Companies are beginning to evaluate not only whether developers can use AI tools, but whether they can use them effectively, safely, and scalably.</p>
+<p>This section focuses on AI-assisted engineering workflows commonly discussed in modern Senior, Lead, and Staff-level engineering interviews.</p>
+<p>Each question also includes important areas that should be covered while answering in interviews.</p>
+<h2>Claude Code | Core Setup | Configuration</h2>
+<h2>Must Know Questions</h2>
+<h2>654. What is the purpose of the CLAUDE.md file and what information should an iOS project include in it?</h2>
+<p>Key points to cover: project memory, architecture conventions, SwiftUI/UIKit rules, coding standards, platform constraints, naming conventions, known platform issues.</p>
+<h2>655. Why should AI tools never directly modify the .pbxproj file?</h2>
+<p>Key points to cover: project corruption risks, merge conflicts, unstable project structures, manual Xcode integration, safe automation boundaries.</p>
+<h2>656. How can you prevent Claude Code from accidentally editing sensitive project files?</h2>
+<p>Key points to cover: PreToolCall hooks, .claude/settings.json, file protection rules, automation safety.</p>
+<h2>657. What are common mistakes developers make while using AI coding assistants?</h2>
+<p>Key points to cover: blind trust, missing reviews, context pollution, insecure code generation, over-reliance on AI.</p>
+<h2>658. How do you safely integrate AI-generated code into production iOS applications?</h2>
+<p>Key points to cover: code review, architecture validation, testing, security review, performance validation.</p>
+<h2>Context Engineering | Token Optimization</h2>
+<h2>Must Know Questions</h2>
+<h2>659. What is context engineering and why is it important in AI-assisted development?</h2>
+<p>Key points to cover: prompt quality, contextual accuracy, reducing hallucinations, structured workflows.</p>
+<h2>660. Claude Code supports a large context window. What commonly fills it quickly in iOS development workflows?</h2>
+<p>Key points to cover: verbose build logs, SwiftUI previews, large source files, long debugging sessions, stack traces.</p>
+<h2>661. How do you reduce token consumption while working with AI coding tools?</h2>
+<p>Key points to cover: summarization, compacting history, limiting file scope, focused prompts, reusable context files.</p>
+<h2>662. How do /context, /compact, and /rewind improve development workflows in Claude Code?</h2>
+<p>Key points to cover: token monitoring, conversation summarization, rollback recovery, stable checkpoints.</p>
+<h2>663. If an AI-assisted refactor breaks the build, how do you recover safely?</h2>
+<p>Key points to cover: rewind workflows, git checkpoints, incremental changes, rollback safety.</p>
+<h2>Advanced Questions</h2>
+<h2>664. What are common causes of hallucinations in AI-generated code?</h2>
+<p>Key points to cover: insufficient context, outdated APIs, ambiguous prompts, incomplete architecture understanding.</p>
+<h2>665. How do you design prompts that produce high-quality iOS code consistently?</h2>
+<p>Key points to cover: explicit architecture rules, platform constraints, structured requirements, examples.</p>
+<h2>666. How do you prevent context pollution during long AI-assisted coding sessions?</h2>
+<p>Key points to cover: session isolation, compact summaries, removing irrelevant history, scoped workflows.</p>
+<h2>Agentic Coding | Multi-Agent Workflows</h2>
+<h2>Must Know Questions</h2>
+<h2>667. What are sub-agents in Claude Code and how do they improve development workflows?</h2>
+<p>Key points to cover: isolated worker sessions, parallel execution, focused tasks, orchestration workflows.</p>
+<h2>668. How would you use multiple AI agents to build an iOS feature in parallel?</h2>
+<p>Key points to cover: separate View/ViewModel/testing tasks, coordination patterns, isolated contexts.</p>
+<h2>669. When should Plan Mode (/plan) be used instead of direct execution prompts?</h2>
+<p>Key points to cover: architectural refactors, multi-file changes, migration planning, risk reduction.</p>
+<h2>670. What are the advantages and disadvantages of agentic coding systems?</h2>
+<p>Key points to cover: speed improvements, orchestration complexity, debugging difficulty, context fragmentation.</p>
+<h2>Advanced Questions</h2>
+<h2>671. How would you orchestrate AI agents in a large iOS codebase safely?</h2>
+<p>Key points to cover: task isolation, ownership boundaries, merge validation, review pipelines.</p>
+<h2>672. What are common coordination problems in multi-agent coding systems?</h2>
+<p>Key points to cover: conflicting edits, duplicated logic, inconsistent abstractions, merge conflicts.</p>
+<h2>673. How do you ensure architectural consistency across AI-generated code written by multiple agents?</h2>
+<p>Key points to cover: shared context files, coding standards, centralized architecture rules, review automation.</p>
+<h2>Hooks | Skills | Workflow Automation</h2>
+<h2>Must Know Questions</h2>
+<h2>674. What is the difference between Hooks and Skills in Claude Code?</h2>
+<p>Key points to cover: automatic lifecycle automation vs reusable manual workflows, event triggers, slash commands.</p>
+<h2>675. How can Hooks improve iOS development workflows?</h2>
+<p>Key points to cover: automatic SwiftLint execution, formatting, validation, testing triggers.</p>
+<h2>676. What are practical examples of custom Skills for iOS projects?</h2>
+<p>Key points to cover: PR review workflows, App Store preflight checks, architecture validation, release automation.</p>
+<h2>677. How would you automate quality checks in AI-assisted coding workflows?</h2>
+<p>Key points to cover: linting, tests, static analysis, CI/CD integration, automated validation.</p>
+<h2>Advanced Questions</h2>
+<h2>678. How do you prevent automation workflows from becoming fragile or dangerous?</h2>
+<p>Key points to cover: scoped permissions, safe execution rules, validation checkpoints, rollback strategies.</p>
+<h2>679. What engineering workflows should never be fully automated by AI?</h2>
+<p>Key points to cover: security decisions, architectural approvals, production releases, critical migrations.</p>
+<h2>MCP | Tool Integration | External Systems</h2>
+<h2>Must Know Questions</h2>
+<h2>680. What is MCP (Model Context Protocol)?</h2>
+<p>Key points to cover: tool interoperability, external context integration, dynamic capability discovery.</p>
+<h2>681. Which MCP servers are most useful for iOS development workflows?</h2>
+<p>Key points to cover: GitHub, XcodeBuildMCP, Jira/Linear, Slack, documentation servers.</p>
+<h2>682. How does MCP improve AI-assisted engineering workflows?</h2>
+<p>Key points to cover: external tool access, automated debugging, issue tracking, contextual awareness.</p>
+<h2>683. How would you integrate XcodeBuildMCP into an iOS development workflow?</h2>
+<p>Key points to cover: automated builds, compiler error parsing, debugging assistance, CI workflows.</p>
+<h2>Advanced Questions</h2>
+<h2>684. What are security risks associated with MCP integrations?</h2>
+<p>Key points to cover: credential exposure, unsafe tool execution, permission boundaries, data leakage.</p>
+<h2>685. How do you safely expose internal engineering systems to AI tools?</h2>
+<p>Key points to cover: scoped permissions, audit logging, access control, environment isolation.</p>
+<h2>GitHub Copilot | AI Coding Assistants</h2>
+<h2>Must Know Questions</h2>
+<h2>686. How does GitHub Copilot differ from Claude Code?</h2>
+<p>Key points to cover: inline completion vs workflow orchestration, context size, multi-file reasoning.</p>
+<h2>687. What types of iOS development tasks are best suited for GitHub Copilot?</h2>
+<p>Key points to cover: boilerplate generation, repetitive code, simple refactors, autocomplete workflows.</p>
+<h2>688. What types of tasks are better suited for Claude Code than Copilot?</h2>
+<p>Key points to cover: architecture discussions, large refactors, debugging workflows, multi-file reasoning.</p>
+<h2>689. What are common risks of relying heavily on AI code completion tools?</h2>
+<p>Key points to cover: insecure code, shallow understanding, outdated APIs, hidden bugs.</p>
+<h2>690. How do you validate AI-generated code before merging into production?</h2>
+<p>Key points to cover: testing, architecture review, performance validation, security auditing.</p>
+<h2>AI-Assisted Architecture | Engineering Practices</h2>
+<h2>Must Know Questions</h2>
+<h2>691. How does AI-assisted development change software architecture practices?</h2>
+<p>Key points to cover: faster scaffolding, abstraction generation, modular workflows, documentation importance.</p>
+<h2>692. Why are architecture conventions more important in AI-assisted development?</h2>
+<p>Key points to cover: consistency, predictable outputs, reusable prompts, scalable collaboration.</p>
+<h2>693. How do reusable context files improve AI-assisted development quality?</h2>
+<p>Key points to cover: persistent memory, shared engineering rules, reduced ambiguity, consistent outputs.</p>
+<h2>694. How do you maintain code quality while moving faster with AI tools?</h2>
+<p>Key points to cover: human review, testing culture, architecture validation, engineering discipline.</p>
+<h2>Advanced Questions</h2>
+<h2>695. How will AI-assisted development change the role of senior iOS engineers?</h2>
+<p>Key points to cover: architectural leadership, orchestration, validation, system thinking, mentoring.</p>
+<h2>696. What engineering skills become more important in an AI-assisted future?</h2>
+<p>Key points to cover: system design, architecture, debugging, critical thinking, communication.</p>
+<h2>697. What engineering skills become less valuable with AI-assisted coding?</h2>
+<p>Key points to cover: repetitive boilerplate writing, manual scaffolding, low-level repetitive tasks.</p>
+<h2>698. How do you balance development speed with maintainability in AI-generated systems?</h2>
+<p>Key points to cover: governance, code reviews, testing, architectural consistency, technical debt management.</p>
+<h2><strong>More</strong></h2>
+<ul>
+<li>How do you structure reusable prompts for engineering teams?</li>
+<li>How do you create shared AI engineering workflows?</li>
+<li>What are governance concerns in AI-assisted development?</li>
+<li>How do you audit AI-generated code for security risks?</li>
+<li>How do AI coding assistants affect software architecture decisions?</li>
+<li>What tasks should never be delegated fully to AI systems?</li>
+<li>How do you prevent hallucinated APIs in AI-generated code?</li>
+</ul>
+<h2>Final Thoughts</h2>
+<p>AI-assisted development is becoming a core engineering skill rather than an optional productivity enhancement.</p>
+<p>Senior iOS engineers are increasingly expected to understand:</p>
+<ul>
+<li>context engineering,</li>
+<li>prompt design,</li>
+<li>multi-agent orchestration,</li>
+<li>AI safety boundaries,</li>
+<li>architecture governance,</li>
+<li>and scalable AI-assisted workflows.</li>
+</ul>
+<p>The strongest engineers will not necessarily be the ones who write the most code manually, but the ones who can:</p>
+<ul>
+<li>orchestrate systems effectively,</li>
+<li>validate AI-generated outputs critically,</li>
+<li>maintain architectural quality,</li>
+<li>and scale engineering workflows safely.</li>
+</ul>
+<p>In Bonus Part 7, we’ll continue with:</p>
+<p>Mobile System Design | Offline-First Architecture | Feed Systems | Chat Systems | Large-Scale iOS Architecture | Scaling SwiftUI Applications | Realtime Systems | Performance at Scale</p>
+        </div>
+        <p class="article-foot"><a class="card-link" href="../blog.html">&larr; All posts</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:ayshindhe@gmail.com" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#profile">About</a></li>
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../case-studies.html">Case Studies</a></li>
+            <li><a href="../blog.html">Blog &amp; Creative</a></li>
+            <li><a href="../feed.xml">RSS Feed</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="../resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Inside iOS Interviews</h3>
+          <ul class="footer-links">
+            <li><a href="../support-url.html">Support URL</a></li>
+            <li><a href="../policy.html#faq">FAQ</a></li>
+            <li><a href="../policy.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="../policy.html">Privacy Policy</a>
+          <a href="../support-url.html">App Support</a>
+          <a href="mailto:ayshindhe@gmail.com">ayshindhe@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Add an Activity Indicator in SwiftUI: The Complete Guide (All Methods) | HiAkash</title>
+  <meta name="description" content="You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user…" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <meta property="og:title" content="How to Add an Activity Indicator in SwiftUI: The Complete Guide (All Methods)" />
+  <meta property="og:description" content="You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user…" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://iosdevakash.github.io/hiakash-site/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html" />
+  <meta property="og:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Add an Activity Indicator in SwiftUI: The Complete Guide (All Methods)" />
+  <meta name="twitter:description" content="You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user…" />
+  <meta name="twitter:image" content="https://iosdevakash.github.io/hiakash-site/assets/og-image.png" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="canonical" href="https://iosdevakash.github.io/hiakash-site/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://iosdevakash.github.io/hiakash-site/feed.xml" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../index.html#about">About</a>
+        <a class="nav-link" href="../services.html">Services</a>
+        <a class="nav-link" href="../case-studies.html">Case Studies</a>
+        <a class="nav-link" href="../blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="../resume.html">Resume</a>
+        <a class="nav-link" href="../policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="../index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="../index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="../index.html#about">About</a></li>
+          <li><a class="mobile-nav-link" href="../services.html">Services</a></li>
+          <li><a class="mobile-nav-link" href="../case-studies.html">Case Studies</a></li>
+          <li><a class="mobile-nav-link" href="../blog.html" aria-current="page">Blog</a></li>
+          <li><a class="mobile-nav-link" href="../resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="../policy.html">App Support &amp; Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <article class="section">
+      <div class="container article-wrap">
+        <a class="btn btn-outline btn-sm" href="../blog.html">&larr; All posts</a>
+        <h1 class="hero-title article-title">How to Add an Activity Indicator in SwiftUI: The Complete Guide (All Methods)</h1>
+        <p class="hero-lead">You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user…</p>
+        <p class="post-date article-date">Jun 15, 2026</p>
+        <div class="article-body">
+<p>You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user taps again. And again. They assume the app is frozen.</p>
+<p>That’s a broken user experience — and an activity indicator is the fix. A spinning wheel costs you five lines of code and buys you user trust. This guide covers every way to implement one, from a one-liner to a fully custom branded spinner, with production tips sprinkled throughout.</p>
+<h2>What is an Activity Indicator and Why Does It Matter?</h2>
+<p>An activity indicator is a visual signal that says: “Hey, I’m working on it — don’t panic.” It’s the spinning wheel you see when an app is fetching data, uploading a file, or processing something in the background.</p>
+<p>Think of it like the “typing…” bubble in iMessage. It’s not doing anything functional — it’s purely communicating. But without it, the silence feels like a bug.</p>
+<p>In SwiftUI, activity indicators come in two flavours:</p>
+<p><strong>Indeterminate</strong> — a spinner with no known end time. Used for network calls, background sync, anything open-ended.</p>
+<p><strong>Determinate</strong> — a progress bar that fills up. Used when you know the total work: file downloads, batch operations, multi-step uploads.</p>
+<h2>The SwiftUI Timeline: A Quick History</h2>
+<p>Before iOS 14, SwiftUI had no native activity indicator. Developers had to reach into UIKit and wrap UIActivityIndicatorView in a UIViewRepresentable. It worked, but it was boilerplate-heavy.</p>
+<p>iOS 14 introduced ProgressView — a clean, native SwiftUI component that handles both indeterminate and determinate cases. Unless you're targeting iOS 13, this is where you should start and probably stop.</p>
+<h2>Method 1: The One-Liner (iOS 14+)</h2>
+<pre><code>struct ContentView: View {
+    var body: some View {
+        ProgressView()
+    }
+}</code></pre>
+<p>That’s the whole thing. SwiftUI renders a circular spinner using the system style, which automatically adapts to light and dark mode, respects the user’s accessibility settings, and matches the platform (iOS vs macOS vs watchOS).</p>
+<p>When you’re prototyping or building an MVP, this is all you need.</p>
+<h2>Method 2: Spinner with a Label</h2>
+<p>Sometimes silence isn’t enough. A label below the spinner gives users context — what is loading, not just that something is loading.</p>
+<pre><code>struct ContentView: View {
+    var body: some View {
+        ProgressView("Fetching your feed…")
+    }
+}</code></pre>
+<p>The string appears below the spinner. Keep it short and specific. “Loading” is lazy. “Fetching your feed” or “Syncing calendar” is honest and useful.</p>
+<h2>Method 3: Custom Colour and Size</h2>
+<p>The default spinner is small and uses the system accent colour. For most apps that’s fine, but if your design system has a specific brand colour, you’ll want to set the tint explicitly.</p>
+<pre><code>struct ContentView: View {
+    var body: some View {
+        ProgressView()
+            .progressViewStyle(CircularProgressViewStyle(tint: .indigo))
+            .scaleEffect(2.0)
+    }
+}</code></pre>
+<p>CircularProgressViewStyle(tint:) applies your brand colour. scaleEffect scales the entire view — 2.0 doubles it without any pixel blurriness since SwiftUI scales vector-based views.</p>
+<h2>Method 4: Reusable Component</h2>
+<p>Hardcoding ProgressView style calls everywhere creates duplication. Build a reusable component once and configure it at the call site.</p>
+<pre><code>struct LoadingSpinner: View {
+    var tint: Color = .accentColor
+    var scale: CGFloat = 1.5
+    var label: String? = nil
+    var body: some View {
+        VStack(spacing: 8) {
+            ProgressView()
+                .progressViewStyle(CircularProgressViewStyle(tint: tint))
+                .scaleEffect(scale)
+            if let label {
+                Text(label)
+                    .font(.caption)
+                    .foregroundColor(.secondary)
+            }
+        }
+    }
+}
+// Usage
+LoadingSpinner(tint: .blue, scale: 2.0, label: "Uploading photo…")</code></pre>
+<p>This is the pattern you’ll use in production. One file, one component, consistent styling across your entire app. If the design team changes the brand colour, you change it in one place.</p>
+<h2>Method 5: Show and Hide Based on State</h2>
+<p>A spinner that’s always visible is just visual noise. In real apps, you show it while work is happening and hide it when it’s done.</p>
+<pre><code>struct ContentView: View {
+    @State private var isLoading = false
+    var body: some View {
+        VStack(spacing: 24) {
+            if isLoading {
+                LoadingSpinner(label: "Loading posts…")
+                    .transition(.opacity)
+            } else {
+                Text("Content loaded ✓")
+                    .foregroundColor(.green)
+            }
+            Button(isLoading ? "Cancel" : "Load Posts") {
+                withAnimation {
+                    isLoading.toggle()
+                }
+            }
+            .buttonStyle(.borderedProminent)
+        }
+        .animation(.easeInOut, value: isLoading)
+    }
+}</code></pre>
+<p>The withAnimation wrapper makes the spinner fade in and out gracefully instead of snapping. It's a small touch but it makes the app feel polished.</p>
+<h2>Method 6: Full-Screen Loading Overlay (The HUD Pattern)</h2>
+<p>This is probably the pattern you’ll use most often. You have existing content on screen — a list, a form, a detail view — and you want to dim it and show a spinner while a background operation runs.</p>
+<pre><code>struct ContentView: View {
+    @State private var isLoading = false
+     var body: some View {
+        ZStack {
+            // Your real content
+            List(1..&lt;15) { i in
+                Text("Row \(i)")
+            }
+            // Loading overlay
+            if isLoading {
+                Color.black
+                    .opacity(0.4)
+                    .ignoresSafeArea()
+                VStack(spacing: 16) {
+                    ProgressView()
+                        .progressViewStyle(CircularProgressViewStyle(tint: .white))
+                        .scaleEffect(1.5)
+                    Text("Saving changes…")
+                        .font(.subheadline)
+                        .foregroundColor(.white)
+                }
+                .padding(28)
+                .background(.ultraThinMaterial)
+                .cornerRadius(16)
+            }
+        }
+        .onAppear { isLoading = true }
+    }
+}</code></pre>
+<p>Two things to notice here. First, .ignoresSafeArea() on the dim layer makes it cover the entire screen including the status bar — otherwise you get an ugly gap at the top. Second, .ultraThinMaterial on the spinner card uses iOS's built-in blur/frosted-glass effect, which looks far better than a plain dark background.</p>
+<h2>Method 7: Determinate Progress Bar (When You Know the Total)</h2>
+<p>If you’re downloading a file, you know the total bytes. If you’re processing 50 images, you know the count. Use a determinate progress bar instead of a spinner — it’s dramatically better UX because users can see progress and estimate wait time.</p>
+<pre><code>struct DownloadView: View {
+    @State private var progress: Double = 0.0
+    @State private var isDownloading = false
+    var body: some View {
+        VStack(spacing: 20) {
+            ProgressView(value: progress, total: 1.0) {
+                Text("Downloading update")
+                    .font(.headline)
+            } currentValueLabel: {
+                Text("\(Int(progress * 100))%")
+                    .foregroundColor(.secondary)
+            }
+            .tint(.blue)
+            .padding()
+            Button(isDownloading ? "Cancel" : "Start Download") {
+                isDownloading.toggle()
+                simulateDownload()
+            }
+            .buttonStyle(.borderedProminent)
+        }
+        .padding()
+    }
+    private func simulateDownload() {
+        Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { timer in
+            if progress &gt;= 1.0 {
+                timer.invalidate()
+                isDownloading = false
+            } else {
+                progress += 0.05
+            }
+        }
+    }
+}</code></pre>
+<p>Notice .tint(.blue) on the ProgressView itself — this is the modern way to set the fill colour on a linear progress bar in iOS 15+, replacing the old accentColor approach.</p>
+<h2>Method 8: UIKit Bridge — UIViewRepresentable (iOS 13 / Legacy)</h2>
+<p>If your deployment target is iOS 13, or you’re maintaining an older codebase, you’ll need to wrap UIActivityIndicatorView manually.</p>
+<pre><code>struct ActivityIndicator: UIViewRepresentable {
+    @Binding var isAnimating: Bool
+    var style: UIActivityIndicatorView.Style = .large
+    var color: UIColor = .gray
+    func makeUIView(context: Context) -&gt; UIActivityIndicatorView {
+        let indicator = UIActivityIndicatorView(style: style)
+        indicator.color = color
+        indicator.hidesWhenStopped = true
+        return indicator
+    }
+    func updateUIView(_ uiView: UIActivityIndicatorView, context: Context) {
+        isAnimating
+            ? uiView.startAnimating()
+            : uiView.stopAnimating()
+    }
+}
+// Usage
+struct ContentView: View {
+    @State private var isAnimating = true
+    var body: some View {
+        VStack {
+            ActivityIndicator(isAnimating: $isAnimating, style: .large, color: .systemBlue)
+            Toggle("Animate", isOn: $isAnimating)
+                .padding()
+        }
+    }
+}</code></pre>
+<p>Understanding how this works is actually a useful SwiftUI lesson. makeUIView is called once to create the underlying UIKit view. updateUIView is called every time SwiftUI detects a state change — so binding isAnimating directly to startAnimating()/stopAnimating() keeps the two worlds in sync automatically.</p>
+<h2>Method 9: Fully Custom Spinner from Scratch</h2>
+<p>Sometimes ProgressView isn't enough. Maybe your design requires a specific animation, a gradient stroke, or multiple rings. Here's how to build one using pure SwiftUI primitives.</p>
+<pre><code>struct BrandedSpinner: View {
+    @State private var rotation: Double = 0
+    var body: some View {
+        ZStack {
+            // Background track
+            Circle()
+                .stroke(Color.gray.opacity(0.2), lineWidth: 5)
+                .frame(width: 52, height: 52)
+            // Animated arc
+            Circle()
+                .trim(from: 0, to: 0.75)
+                .stroke(
+                    AngularGradient(
+                        colors: [.purple, .blue, .purple.opacity(0)],
+                        center: .center
+                    ),
+                    style: StrokeStyle(lineWidth: 5, lineCap: .round)
+                )
+                .frame(width: 52, height: 52)
+                .rotationEffect(.degrees(rotation))
+                .onAppear {
+                    withAnimation(.linear(duration: 0.9).repeatForever(autoreverses: false)) {
+                        rotation = 360
+                    }
+                }
+        }
+    }
+}</code></pre>
+<p>Circle().trim(from:to:) cuts the circle to 75% of its circumference — that's the arc. AngularGradient fades from purple to transparent so one end of the arc is solid and the other dissolves, creating the illusion the arc is "chasing" itself. The .repeatForever(autoreverses: false) tells SwiftUI to spin in one direction continuously.</p>
+<p>You can adjust trim, colours, and lineWidth to match any brand.</p>
+<h2>Common Mistakes and How to Avoid Them</h2>
+<p><strong>Forgetting to hide the spinner.</strong> The most common bug: isLoading never gets set to false when the async task errors out. Always handle your error path.</p>
+<pre><code>// Wrong — spinner stays visible on error
+func loadData() async {
+    isLoading = true
+    let data = try? await api.fetch()
+    isLoading = false  // never reached if fetch throws
+}
+// Right - defer guarantees cleanup
+func loadData() async {
+    isLoading = true
+    defer { isLoading = false }
+    let data = try? await api.fetch()
+}</code></pre>
+<p><strong>Updating UI from a background thread.</strong> If your async work runs off the main thread, setting isLoading = false directly can cause crashes or visual glitches in SwiftUI.</p>
+<pre><code>// Safe — always update on main actor
+await MainActor.run {
+    isLoading = false
+}
+// Or mark your ViewModel with @MainActor
+@MainActor
+class FeedViewModel: ObservableObject {
+    @Published var isLoading = false
+}</code></pre>
+<p><strong>Using scaleEffect over frame.</strong> Never try to resize a ProgressView with a frame modifier — it doesn't work as you'd expect. scaleEffect is the right tool.</p>
+<p><strong>Stacking overlays on a NavigationStack.</strong> When you use a ZStack overlay inside a NavigationStack, sometimes the overlay appears behind the navigation bar. Attach the overlay to the NavigationStack itself rather than the inner view.</p>
+<h2>Accessibility Considerations</h2>
+<p>SwiftUI’s ProgressView is accessible out of the box — VoiceOver announces it as "In progress" automatically. But you can do better.</p>
+<pre><code>ProgressView("Uploading photo…")
+    .accessibilityLabel("Uploading photo, please wait")
+    .accessibilityValue(isLoading ? "Loading" : "Complete")</code></pre>
+<p>For custom spinners built from scratch, add the accessibilityElement modifier to make sure VoiceOver sees it as a single interactive element rather than individual shape components.</p>
+<h2>Performance Considerations</h2>
+<p>Activity indicators are lightweight, but a few things to keep in mind:</p>
+<p><strong>Don’t animate when off-screen.</strong> If a view with an activity indicator leaves the screen (e.g. user navigates away), SwiftUI automatically pauses repeatForever animations. You don't need to manage this manually.</p>
+<p><strong>Avoid unnecessary state updates.</strong> If your isLoading flag is published from a ViewModel, make sure it only changes when genuinely needed. Every change triggers a re-render of the view hierarchy containing the spinner.</p>
+<p><strong>Use task modifier for async work</strong> instead of onAppear + manual Task { } management. The task modifier automatically cancels the async operation when the view disappears — which also means you naturally stop loading.</p>
+<pre><code>.task {
+    isLoading = true
+    defer { isLoading = false }
+    await viewModel.loadFeed()
+}</code></pre>
+<h2>Production Pattern: ViewModel-Driven Loading</h2>
+<p>In a real app with proper architecture, loading state lives in the ViewModel, not the View.</p>
+<pre><code>@MainActor
+class FeedViewModel: ObservableObject {
+    @Published var posts: [Post] = []
+    @Published var isLoading = false
+    @Published var errorMessage: String? = nil
+
+    func loadFeed() async {
+        isLoading = true
+        defer { isLoading = false }
+        do {
+            posts = try await APIClient.shared.fetchPosts()
+        } catch {
+            errorMessage = error.localizedDescription
+        }
+    }
+}
+    struct FeedView: View {
+    @StateObject private var viewModel = FeedViewModel()
+    var body: some View {
+        ZStack {
+            List(viewModel.posts) { post in
+                Text(post.title)
+            }
+            if viewModel.isLoading {
+                LoadingSpinner(label: "Loading your feed…")
+            }
+        }
+        .task { await viewModel.loadFeed() }
+        .alert("Error", isPresented: .constant(viewModel.errorMessage != nil)) {
+            Button("OK") { viewModel.errorMessage = nil }
+        } message: {
+            Text(viewModel.errorMessage ?? "")
+        }
+    }
+}</code></pre>
+<p>This is the architecture pattern you’d see in a production codebase — loading state is owned and driven by the ViewModel, the View just renders whatever state it receives.</p>
+<h2>Comparison Table</h2>
+<p>Method iOS Use Case Customisable ProgressView() 14+ Quick default spinner Minimal ProgressView("Label") 14+ Spinner with context text Minimal CircularProgressViewStyle(tint:) 14+ Brand colour spinner Colour + size LoadingSpinner component 14+ Consistent across app Fully State-toggled ProgressView 14+ Show/hide during async work Full ZStack HUD overlay 14+ Spinner over existing content Full ProgressView(value:total:) 14+ Downloads, batch progress Colour + labels UIViewRepresentable bridge 13+ Legacy codebases Colour + style Custom trim + AngularGradient 13+ Fully branded spinner Unlimited</p>
+<h2>Interview Insights</h2>
+<p>These come up surprisingly often in iOS interviews:</p>
+<p><strong>“What’s the difference between indeterminate and determinate progress?”</strong> Indeterminate = unknown duration, shows a spinner. Determinate = known total, shows a filling bar. The real answer interviewers want: you know when to use each one.</p>
+<p><strong>“How did SwiftUI handle activity indicators before iOS 14?”</strong> Via UIViewRepresentable wrapping UIActivityIndicatorView. Understanding this shows you know the evolution of the framework.</p>
+<p><strong>“How do you safely update UI state from an async context?”</strong> Using @MainActor on the ViewModel, or await MainActor.run { } at the update site. Never update @Published properties from a background thread.</p>
+<p><strong>“How would you implement a full-screen loading overlay without blocking navigation?”</strong> Attach the ZStack overlay to the NavigationStack root rather than a child view, so the dim layer covers the navigation bar too.</p>
+<h2>Common Mistakes Quick Reference</h2>
+<p>Mistake Fix Spinner stays visible on error Use defer { isLoading = false } UI update crash from background thread Use @MainActor on ViewModel Resizing with .frame doesn't work Use .scaleEffect instead Overlay appears behind nav bar Attach overlay to NavigationStack No accessibility label on custom spinner Add .accessibilityLabel() Forgetting dark mode on custom spinner Test in both appearances; use Color.primary</p>
+<h2>FAQ</h2>
+<p><strong>Q: Should I use ProgressView or UIActivityIndicatorView?</strong>
+ Use ProgressView for any iOS 14+ target. It's native SwiftUI, dark-mode aware, and needs zero boilerplate. Only reach for UIActivityIndicatorView if you must support iOS 13.</p>
+<p><strong>Q: How do I make the spinner white for use on dark backgrounds?</strong>
+ Pass .white as the tint: CircularProgressViewStyle(tint: .white).</p>
+<p><strong>Q: Can I show a spinner in a Button label?</strong>
+ Yes. Put a ProgressView directly inside the button's label closure — useful for "Save" buttons that disable while a request runs.</p>
+<pre><code>Button {
+    Task { await save() }
+} label: {
+    if isSaving {
+        ProgressView().tint(.white)
+    } else {
+        Text("Save")
+    }
+}
+.disabled(isSaving)</code></pre>
+<p><strong>Q: How do I centre the spinner on screen?</strong>
+ Wrap it in a VStack or Spacer combination, or use .frame(maxWidth: .infinity, maxHeight: .infinity) on a container.</p>
+<p><strong>Q: Why does my custom spinner jump or reset when the view re-renders?</strong>
+ Move the animation state into a separate subview with its own @State. When a parent view re-renders, child views retain their own state — so keeping the spinner self-contained prevents resets.</p>
+<p><strong>Q: Does ProgressView work on watchOS and macOS?</strong>
+ Yes, with caveats. On watchOS it renders as expected. On macOS, the linear style renders as a macOS-style bar and the circular indeterminate style renders as a spinning beachball-style indicator — but tint colour customisation is broken on macOS Sonoma.</p>
+<h2>Summary / Cheat Sheet</h2>
+<pre><code>// 1. Basic spinner
+ProgressView()
+
+// 2. Spinner with label
+ProgressView("Loading…")
+
+// 3. Custom colour + size
+ProgressView()
+    .progressViewStyle(CircularProgressViewStyle(tint: .blue))
+    .scaleEffect(1.5)
+
+// 4. Toggle on/off
+@State var isLoading = false
+if isLoading { ProgressView() }
+
+// 5. Full-screen HUD
+ZStack {
+    ContentView()
+    if isLoading {
+        Color.black.opacity(0.4).ignoresSafeArea()
+        ProgressView().tint(.white)
+    }
+}
+
+// 6. Determinate progress bar
+ProgressView(value: progress, total: 1.0)
+
+// 7. Legacy iOS 13 bridge
+struct ActivityIndicator: UIViewRepresentable { … }
+
+// 8. Always use defer to hide spinner
+defer { isLoading = false }
+
+// 9. Keep loading state in ViewModel
+
+@MainActor class ViewModel: ObservableObject {
+    @Published var isLoading = false
+}</code></pre>
+<p>The humble activity indicator is one of those things that takes five minutes to add but makes a real difference to how polished your app feels. Start with ProgressView(), extract it into a reusable component, drive it from your ViewModel, and you'll have a pattern that scales from prototype to App Store release.</p>
+        </div>
+        <p class="article-foot"><a class="card-link" href="../blog.html">&larr; All posts</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="../index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:ayshindhe@gmail.com" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="../index.html#profile">About</a></li>
+            <li><a href="../services.html">Services</a></li>
+            <li><a href="../case-studies.html">Case Studies</a></li>
+            <li><a href="../blog.html">Blog &amp; Creative</a></li>
+            <li><a href="../feed.xml">RSS Feed</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="../resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Inside iOS Interviews</h3>
+          <ul class="footer-links">
+            <li><a href="../support-url.html">Support URL</a></li>
+            <li><a href="../policy.html#faq">FAQ</a></li>
+            <li><a href="../policy.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="../policy.html">Privacy Policy</a>
+          <a href="../support-url.html">App Support</a>
+          <a href="mailto:ayshindhe@gmail.com">ayshindhe@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
