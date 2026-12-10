@@ -1346,3 +1346,32 @@ a {
     scroll-behavior: auto !important;
   }
 }
+
+/* Recommendation paragraphs inside testimonial quote blocks */
+.testimonial-quote p { margin: 0 0 0.75rem; }
+.testimonial-quote p:last-child { margin-bottom: 0; }
+
+/* Recognition / award card */
+.award-card {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+.award-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+.award-body .eyebrow { display: inline-block; margin-bottom: 1rem; }
+.award-title { font-size: clamp(1.5rem, 3vw, 2rem); margin-bottom: 0.75rem; }
+.award-meta { margin-bottom: 1.25rem; flex-grow: 0; }
+@media (max-width: 760px) {
+  .award-card { grid-template-columns: 1fr; }
+  .award-media img { max-width: 340px; }
+}
+
+/* Recommendations grid: cards hug their own text */
+#recommendations .grid-3 { align-items: start; }
