@@ -1145,6 +1145,18 @@ a {
   color: var(--color-success);
 }
 
+.form-direct {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--color-muted-foreground);
+}
+
+.form-direct a {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
 /* Accordion (FAQ) */
 .accordion {
   display: grid;

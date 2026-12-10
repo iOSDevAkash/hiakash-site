@@ -77,20 +77,42 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Accessible Form Handling (Contact & Resume Request Forms)
-  document.querySelectorAll('form[data-enhanced-form]').forEach((form) => {
+  // 4. Form Handling — hand the message to the visitor's own email app, addressed to Akash.
+  //    The page stores and sends nothing itself, so the status text must not claim receipt.
+  const DEFAULT_RECIPIENT = 'ayshindhe@gmail.com';
+  const looksLikeEmail = (value) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(value || '');
+
+  const buildMailto = (form, recipient) => {
+    const lines = [];
+    form.querySelectorAll('input, select, textarea').forEach((field) => {
+      if (field.type === 'submit' || field.type === 'button' || field.type === 'hidden') return;
+      const value = field.value.trim();
+      if (!value) return;
+      const label = form.querySelector(`label[for="${field.id}"]`);
+      const name = label
+        ? label.textContent.replace('*', '').trim()
+        : field.getAttribute('aria-label') || field.name;
+      lines.push(`${name}: ${value}`);
+    });
+    const subject = form.getAttribute('data-mailto-subject') || 'Message from hiakash.com';
+    return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+  };
+
+  document.querySelectorAll('form[data-mailto-form]').forEach((form) => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const statusEl = form.querySelector('[data-form-status]');
-      const submitBtn = form.querySelector('button[type="submit"]');
-      const requiredFields = Array.from(form.querySelectorAll('[required]'));
+      // Cloudflare's email obfuscation can rewrite the attribute on the way out,
+      // so fall back to the known address when the value is no longer an email.
+      const declared = form.getAttribute('data-mailto');
+      const recipient = looksLikeEmail(declared) ? declared : DEFAULT_RECIPIENT;
       const missing = [];
 
-      requiredFields.forEach((field) => {
-        const val = field.value.trim();
+      form.querySelectorAll('[required]').forEach((field) => {
+        const value = field.value.trim();
         const isEmail = field.type === 'email';
-        const emailValid = !isEmail || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
-        if (!val || !emailValid) {
+        const emailValid = !isEmail || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+        if (!value || !emailValid) {
           const label = form.querySelector(`label[for="${field.id}"]`);
           missing.push(label ? label.textContent.replace('*', '').trim() : field.name);
         }
@@ -104,21 +126,19 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      const originalLabel = submitBtn.textContent;
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Sending...';
+      const href = buildMailto(form, recipient);
 
-      window.setTimeout(() => {
-        submitBtn.disabled = false;
-        submitBtn.textContent = originalLabel;
-        if (statusEl) {
-          statusEl.className = 'form-status is-visible is-success';
-          statusEl.textContent =
-            form.getAttribute('data-success-message') ||
-            'Thanks for saying Hi! Your message has been received — Akash will reply within 24–48 hours.';
-        }
-        form.reset();
-      }, 450);
+      if (statusEl) {
+        statusEl.className = 'form-status is-visible is-success';
+        statusEl.textContent = 'Your email app is opening with this message ready to send. If nothing opened, email ';
+        const link = document.createElement('a');
+        link.href = href;
+        link.textContent = recipient;
+        statusEl.appendChild(link);
+        statusEl.appendChild(document.createTextNode('.'));
+      }
+
+      window.location.href = href;
     });
   });
 });
