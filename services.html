@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software Solutions | HiAkash</title>
+  <meta name="description" content="Custom iOS apps, web product engineering, technical architecture, and QA software solutions by Akash Shindhe." />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="services.html" aria-current="page">Services</a>
+        <a class="nav-link" href="blog.html">Blog</a>
+        <a class="nav-link" href="resume.html">Resume</a>
+        <a class="nav-link" href="policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="services.html" aria-current="page">Services</a></li>
+          <li><a class="mobile-nav-link" href="blog.html">Blog</a></li>
+          <li><a class="mobile-nav-link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="policy.html">App Support &amp; Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" style="padding-bottom:3.5rem;">
+      <div class="container">
+        <span class="eyebrow">Software Solutions</span>
+        <h1 class="hero-title" style="max-width:48rem;">Focused <span class="accent-text">Software Solutions</span></h1>
+        <p class="hero-lead">
+          Practical engineering across iOS, web platforms, technical architecture, quality assurance, and 1:1 mentorship on Topmate.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">
+            Book 1:1 on Topmate &nearr;
+          </a>
+          <a class="btn btn-outline" href="#testimonials">Read 8 Testimonials</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" data-filter-group="services-grid" role="group" aria-label="Filter software solutions">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All Solutions (4)</button>
+          <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false">iOS &amp; Mobile</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; Architecture</button>
+          <button class="filter-btn" type="button" data-filter="qa" aria-pressed="false">QA &amp; Testing</button>
+        </div>
+
+        <div class="grid-2" data-filter-target="services-grid">
+          <article id="app-dev" class="card" data-category="mobile">
+            <span class="tag" style="align-self:flex-start;margin-bottom:1rem;">iOS &amp; Mobile</span>
+            <h2 class="card-title">iOS App Development</h2>
+            <p class="card-kicker">Native Swift &amp; SwiftUI</p>
+            <p class="card-body">End-to-end iOS applications with offline-first storage, clean UI, in-app purchases, and App Store release support.</p>
+            <a class="card-link" href="index.html#contact">Start an iOS project &rarr;</a>
+          </article>
+
+          <article id="product-eng" class="card" data-category="web">
+            <span class="tag" style="align-self:flex-start;margin-bottom:1rem;">Web &amp; Architecture</span>
+            <h2 class="card-title">Web &amp; Product Engineering</h2>
+            <p class="card-kicker">MVPs &amp; Full-Stack Delivery</p>
+            <p class="card-body">Responsive web applications, API integrations, and production-ready codebases built for speed and maintainability.</p>
+            <a class="card-link" href="index.html#contact">Scope your build &rarr;</a>
+          </article>
+
+          <article id="architecture" class="card" data-category="web mobile">
+            <span class="tag" style="align-self:flex-start;margin-bottom:1rem;">Web &amp; Architecture</span>
+            <h2 class="card-title">Product Architecture &amp; Strategy</h2>
+            <p class="card-kicker">Technical Scoping &amp; Roadmaps</p>
+            <p class="card-body">System design, feature prioritization, and technical roadmaps that align engineering effort with business goals.</p>
+            <a class="card-link" href="index.html#contact">Book a scoping call &rarr;</a>
+          </article>
+
+          <article id="qa" class="card" data-category="qa">
+            <span class="tag" style="align-self:flex-start;margin-bottom:1rem;">QA &amp; Testing</span>
+            <h2 class="card-title">Quality Assurance &amp; Testing</h2>
+            <p class="card-kicker">Release Hardening</p>
+            <p class="card-body">Structured test plans, regression verification, and edge-case audits before every launch.</p>
+            <a class="card-link" href="index.html#contact">Audit your release &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">How We Work</span>
+          <h2 class="section-title">Engagement Models</h2>
+          <p class="section-subtitle">Flexible collaboration whether you need a focused sprint or ongoing leadership.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3 class="card-title">01. Discovery &amp; Audit</h3>
+            <p class="card-body">A 1–2 week deep dive into your iOS app, product roadmap, or DevRel funnel with an actionable execution plan.</p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">02. Zero-to-One Build</h3>
+            <p class="card-body">Hands-on iOS engineering and product management to take your concept from wireframes to TestFlight and App Store launch.</p>
+          </div>
+          <div class="card">
+            <h3 class="card-title">03. Fractional Leadership</h3>
+            <p class="card-body">Ongoing part-time Product Management, DevRel, or Sales Engineering embedded directly with your founding team.</p>
+          </div>
+        </div>
+
+        <div class="spotlight" style="margin-top:3rem;">
+          <div>
+            <span class="eyebrow" style="background:#27272A;border-color:#3F3F46;color:#60A5FA;">Topmate &middot; 4.8/5 Rating</span>
+            <h2 class="section-title">1:1 Mentorship, Mock Interviews &amp; Resume Reviews</h2>
+            <p>
+              Book focused 1:1 video sessions (Quick Chat, Career Guidance, Mock Interview, Resume Review, Interview Prep) or send a free Priority DM via <strong>topmate.io/hiakash</strong>.
+            </p>
+          </div>
+          <div class="spotlight-actions">
+            <a class="btn btn-accent" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Book on Topmate &nearr;</a>
+            <a class="btn btn-outline" href="index.html#contact" style="border-color:#FAFAFA;color:#FAFAFA;background:transparent;">Project Inquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-header" style="margin-bottom:0;">
+            <span class="eyebrow">Topmate Reviews</span>
+            <h2 class="section-title">What Mentees &amp; Engineers Say</h2>
+            <p class="section-subtitle">All 8 verified testimonials from 1:1 mock interviews, resume reviews, and career guidance sessions on Topmate.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">View Profile on Topmate &nearr;</a>
+        </div>
+
+        <div class="testimonial-summary-bar" aria-label="Topmate rating summary">
+          <div class="testimonial-score-group">
+            <div class="testimonial-score">4.8 <span>/ 5</span></div>
+            <div>
+              <div class="testimonial-score-meta">8 verified testimonials &middot; 17 bookings</div>
+              <div class="testimonial-source">People&rsquo;s Choice &middot; Top 5% &middot; Community Care on Topmate</div>
+            </div>
+          </div>
+          <div class="testimonial-tags" aria-label="Session feedback highlights">
+            <span class="rating-pill">Insightful &middot; 6</span>
+            <span class="rating-pill">Helpful &middot; 2</span>
+            <span class="rating-pill">Friendly &middot; 2</span>
+          </div>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card is-pinned">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                  <span class="tag">Pinned</span>
+                </div>
+                <span class="post-date">Sep 5, 2026</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Perfect person to talk if you actually looking to learn, has a great way of explaining things and feedbacks from him were really insightful.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">RG</span>
+              <div>
+                <div class="testimonial-author">Rachit Goyal</div>
+                <div class="testimonial-source">Verified Topmate Session</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Dec 7, 2023</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Thanks for this mock interview it has help to work on my weak area and it has helped me to improve more on strong area. These will give me an idea to well prepared on the concepts and practical implementation.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">NG</span>
+              <div>
+                <div class="testimonial-author">Navindas Ankush Ghadge</div>
+                <div class="testimonial-source">Mock Interview &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Mar 9, 2025</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Had a very good discussion , got useful information about resume writing and reach out to recruiter.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">RS</span>
+              <div>
+                <div class="testimonial-author">Ramkrishna Sharma</div>
+                <div class="testimonial-source">Resume &amp; Outreach &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Dec 11, 2023</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Thanks for having the mock interview Akash. Your views were insightful and the mock was really helpful.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">SS</span>
+              <div>
+                <div class="testimonial-author">Sunil Sharma</div>
+                <div class="testimonial-source">Mock Interview &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    4.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Mar 9, 2025</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">It was an insightful session. I have received input that will improve my resume, which will lead to a better reach.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">KS</span>
+              <div>
+                <div class="testimonial-author">Kushal Shah</div>
+                <div class="testimonial-source">Resume Review &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    4.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Mar 9, 2025</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">time seems invested, received clarity in my thoughts for the next career move. Thanks</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">K</span>
+              <div>
+                <div class="testimonial-author">KUSHAL</div>
+                <div class="testimonial-source">Career Guidance &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Feb 6, 2024</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Very insightful and thoughtful, your guidance was a grace.</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">SS</span>
+              <div>
+                <div class="testimonial-author">Sunil Sharma</div>
+                <div class="testimonial-source">Verified Topmate Session</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="testimonial-top">
+                <div class="testimonial-badges">
+                  <span class="rating-pill">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    5.0 / 5
+                  </span>
+                </div>
+                <span class="post-date">Apr 6, 2025</span>
+              </div>
+              <div class="testimonial-quote-wrap" style="margin-top:1rem;">
+                <svg class="testimonial-quote-icon" width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.548-0.043zM12.516 7c1.933 0 3.5 1.567 3.5 3.5s-1.567 3.5-3.5 3.5-3.5-1.567-3.5-3.5l-0.016-0.5c0-3.866 3.134-7 7-7v2c-1.336 0-2.591 0.52-3.536 1.464-0.182 0.182-0.348 0.375-0.497 0.578 0.179-0.028 0.362-0.043 0.549-0.043z"/></svg>
+                <blockquote class="testimonial-quote">Akash is great mentor</blockquote>
+              </div>
+            </div>
+            <div class="testimonial-author-row">
+              <span class="testimonial-avatar" aria-hidden="true">MA</span>
+              <div>
+                <div class="testimonial-author">Maanas Agrawal</div>
+                <div class="testimonial-source">1:1 Mentorship &middot; Topmate</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="/cdn-cgi/l/email-protection#7d1c040e1514131915183d1a101c1411531e1210" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#profile">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog &amp; Creative</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Inside iOS Interviews</h3>
+          <ul class="footer-links">
+            <li><a href="support-url.html">Support URL</a></li>
+            <li><a href="policy.html#faq">FAQ</a></li>
+            <li><a href="policy.html#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="policy.html">Privacy Policy</a>
+          <a href="support-url.html">App Support</a>
+          <a href="/cdn-cgi/l/email-protection#b1d0c8c2d9d8dfd5d9d4f1d6dcd0d8dd9fd2dedc"><span class="__cf_email__" data-cfemail="04657d776c6d6a606c61446369656d682a676b69">[email&#160;protected]</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/main.js"></script>
+</body>
+</html>
