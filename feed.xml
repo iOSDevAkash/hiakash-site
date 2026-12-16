@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>HiAkash - Engineering Notes</title>
-    <link>https://iosdevakash.github.io/hiakash-site/blog.html</link>
-    <atom:link href="https://iosdevakash.github.io/hiakash-site/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://hiakash.com/blog.html</link>
+    <atom:link href="https://hiakash.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>SwiftUI, Swift Concurrency, iOS interview prep, Xcode and AI coding workflows, written by Akash Shindhe.</description>
     <language>en</language>
     <lastBuildDate>Sun, 05 Jul 2026 08:30:52 +0000</lastBuildDate>
     <item>
       <title>Before You Buy More Claude Code Credits, Read This</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/before-you-buy-more-claude-code-credits-read-this-b1811c260e7d.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/before-you-buy-more-claude-code-credits-read-this-b1811c260e7d.html</guid>
+      <link>https://hiakash.com/blog/before-you-buy-more-claude-code-credits-read-this-b1811c260e7d.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/before-you-buy-more-claude-code-credits-read-this-b1811c260e7d.html</guid>
       <pubDate>Sun, 05 Jul 2026 08:30:52 +0000</pubDate>
       <description>I Hooked Claude Code to OpenRouter, and I’m Never Paying for API Credits Again</description>
       <content:encoded><![CDATA[<h2>I Hooked Claude Code to OpenRouter, and I’m Never Paying for API Credits Again</h2>
 <p>Anthropic recently changed the game with <strong>Claude Code</strong> , bringing an agentic AI assistant directly into our terminals. But there’s a catch: hitting Anthropic’s API natively can burn through your wallet fast. Instead of stressing about API costs or paying for a Claude Pro subscription, you can use Claude Code with completely free models.</p>
 <p><strong>💡 Not a Medium Member? You can read this entire article for free using my Friend Link.</strong></p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/b1811c260e7d-01.jpeg" alt="" loading="lazy" /></figure>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/b1811c260e7d-02.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/b1811c260e7d-01.jpeg" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/b1811c260e7d-02.png" alt="" loading="lazy" /></figure>
 <p>Yesterday, <a href="stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html">I showed you how to connect Xcode 26 to OpenRouter.</a></p>
 <p>Today, I’m going to show you how to apply that exact same magic to Anthropic’s official CLI tool. <strong>You can route Claude Code through OpenRouter and access powerful, completely free AI models.</strong> This means you get all the autonomous, terminal-native file editing of Claude Code, without paying a dime for API usage.</p>
 <p>Let’s set it up.</p>
@@ -49,7 +49,7 @@
 <p>Your key will look similar to:</p>
 <blockquote><p>sk-or-v1-xxxxxxxxxxxxxxxxxxxxxxxx</p></blockquote>
 <p>Copy this key to your clipboard. We’ll need it for the terminal.</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/b1811c260e7d-03.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/b1811c260e7d-03.png" alt="" loading="lazy" /></figure>
 <h2>Step 2 — Override the Base URL</h2>
 <p>By default, Claude Code points to api.anthropic.com. We need to override this using environment variables so it points to OpenRouter instead.</p>
 <p>Open your terminal configuration file (like ~/.zshrc or ~/.bash_profile) and add the following lines:</p>
@@ -98,8 +98,8 @@ export ANTHROPIC_MODEL="nvidia/nemotron-3-ultra-550b-a55b:free"  </code></pre>
     </item>
     <item>
       <title>Free GPT-5.5, Claude Opus 4.6/4.7/4.8 &amp; GLM 5.2 in Claude Code — Get Up to $125 in AI Credits</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/free-gpt-5-5-claude-opus-4-6-4-7-4-8-glm-5-2-in-claude-code-get-up-to-125-in-ai-credits-eb4910c6d2e2.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/free-gpt-5-5-claude-opus-4-6-4-7-4-8-glm-5-2-in-claude-code-get-up-to-125-in-ai-credits-eb4910c6d2e2.html</guid>
+      <link>https://hiakash.com/blog/free-gpt-5-5-claude-opus-4-6-4-7-4-8-glm-5-2-in-claude-code-get-up-to-125-in-ai-credits-eb4910c6d2e2.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/free-gpt-5-5-claude-opus-4-6-4-7-4-8-glm-5-2-in-claude-code-get-up-to-125-in-ai-credits-eb4910c6d2e2.html</guid>
       <pubDate>Thu, 02 Jul 2026 16:43:54 +0000</pubDate>
       <description>Claude Code is one of the most capable AI coding assistants available today — but frequent usage can quickly lead to API costs.</description>
       <content:encoded><![CDATA[<p>If you’re looking for a way to start using Claude Code without paying upfront, AgentRouter offers an excellent alternative. By connecting Claude Code to AgentRouter, new users can receive <strong>up to $125 in free AI credits (subject to current promotions)</strong> while gaining access to multiple leading AI models through a single API.</p>
@@ -109,7 +109,7 @@ export ANTHROPIC_MODEL="nvidia/nemotron-3-ultra-550b-a55b:free"  </code></pre>
 <p><a href="https://agentrouter.org/register?aff=5J24" target="_blank" rel="noopener noreferrer">Click Here</a>.</p>
 <p>After creating your account, you’ll receive promotional credits based on the current offer available to new users.</p>
 <h2>Step 2: Generate an API Key</h2>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/eb4910c6d2e2-01.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/eb4910c6d2e2-01.png" alt="" loading="lazy" /></figure>
 <p>From the AgentRouter dashboard:</p>
 <ol>
 <li>Navigate to <strong>API Keys</strong></li>
@@ -140,7 +140,7 @@ export ANTHROPIC_AUTH_TOKEN=YOUR_AGENTROUTER_API_KEY</code></pre>
 <h2>Supported Models and Pricing</h2>
 <p>One of AgentRouter’s biggest advantages is that you’re not limited to a single AI provider. It gives you access to multiple leading models through the same API endpoint, making it easy to switch models based on your use case or budget.</p>
 <p>Current supported models include:</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/eb4910c6d2e2-02.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/eb4910c6d2e2-02.png" alt="" loading="lazy" /></figure>
 <h2>Why This Matters</h2>
 <p>Unlike purchasing credits directly from a single AI provider, AgentRouter lets you choose the right model for each task:</p>
 <ul>
@@ -182,8 +182,8 @@ export ANTHROPIC_AUTH_TOKEN=YOUR_AGENTROUTER_API_KEY</code></pre>
     </item>
     <item>
       <title>I Cancelled My AI Coding Subscription. Xcode 26 and One Free Trick Is All I Use Now</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html</guid>
+      <link>https://hiakash.com/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/stop-paying-for-ai-coding-subscriptions-how-to-use-openrouter-in-xcode-26-for-free-c5a309d8d573.html</guid>
       <pubDate>Mon, 29 Jun 2026 18:51:05 +0000</pubDate>
       <description>Apple has taken a huge leap with Xcode 26 by bringing Apple Intelligence directly into the IDE. Instead of switching between your browser…</description>
       <content:encoded><![CDATA[<p>Apple has taken a huge leap with <strong>Xcode 26</strong> by bringing <strong>Apple Intelligence</strong> directly into the IDE. Instead of switching between your browser and ChatGPT, you can now ask coding questions, generate code, explain complex logic, refactor functions, and write documentation — all without leaving Xcode.</p>
@@ -192,7 +192,7 @@ export ANTHROPIC_AUTH_TOKEN=YOUR_AGENTROUTER_API_KEY</code></pre>
 <p><strong>You can connect Xcode to OpenRouter and access hundreds of AI models — including many completely free ones.</strong></p>
 <p>This means you aren’t limited to a single provider or forced into expensive monthly subscriptions.</p>
 <p>Let’s set it up.</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/c5a309d8d573-01.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/c5a309d8d573-01.png" alt="" loading="lazy" /></figure>
 <h2>What is OpenRouter?</h2>
 <p>OpenRouter provides a unified API that gives developers access to hundreds of large language models from providers such as:</p>
 <ul>
@@ -243,12 +243,12 @@ Intelligence</code></pre>
 <p>API Key Header</p>
 <p>API Key YOUR_API_KEY</p>
 <p>DescriptionOpenRouter</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/c5a309d8d573-02.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/c5a309d8d573-02.png" alt="" loading="lazy" /></figure>
 <blockquote><p><strong>Important:</strong> Do <strong>not</strong> append /v1 to the URL.</p></blockquote>
 <blockquote><p>Xcode automatically adds the required API version internally.</p></blockquote>
 <p>Click <strong>Add</strong>.</p>
 <p>That’s it.</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/c5a309d8d573-03.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/c5a309d8d573-03.png" alt="" loading="lazy" /></figure>
 <h2>Step 4 — Choose Your AI Model</h2>
 <p>After adding OpenRouter, select it from the provider list.</p>
 <p>You’ll now see access to hundreds of available models.</p>
@@ -261,7 +261,7 @@ Intelligence</code></pre>
 <li>Mistral Small</li>
 </ul>
 <p>Since the catalog is extensive and changes regularly, it’s a good idea to bookmark your favorite models on the OpenRouter website. Those bookmarked models automatically appear at the top of Xcode’s model picker, making them much easier to access.</p>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/c5a309d8d573-04.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/c5a309d8d573-04.png" alt="" loading="lazy" /></figure>
 <h2>Start Coding</h2>
 <p>Once everything is configured, open the built-in AI chat in Xcode.</p>
 <p>You can now use your selected OpenRouter model for tasks such as:</p>
@@ -318,11 +318,11 @@ Intelligence</code></pre>
     </item>
     <item>
       <title>How to Stop Fighting SwiftUI State: A Production-Level Code Guide Every iOS Developer Needs</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/how-to-stop-fighting-swiftui-state-a-production-level-architecture-guide-every-ios-developer-needs-2c28274a3cec.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/how-to-stop-fighting-swiftui-state-a-production-level-architecture-guide-every-ios-developer-needs-2c28274a3cec.html</guid>
+      <link>https://hiakash.com/blog/how-to-stop-fighting-swiftui-state-a-production-level-architecture-guide-every-ios-developer-needs-2c28274a3cec.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/how-to-stop-fighting-swiftui-state-a-production-level-architecture-guide-every-ios-developer-needs-2c28274a3cec.html</guid>
       <pubDate>Tue, 16 Jun 2026 11:23:26 +0000</pubDate>
       <description>Clean Views · Unidirectional Data Flow · State Management · Validation · Navigation · Analytics · Real-World Feature Design</description>
-      <content:encoded><![CDATA[<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/2c28274a3cec-01.jpeg" alt="" loading="lazy" /></figure>
+      <content:encoded><![CDATA[<figure><img src="https://hiakash.com/assets/blog/2c28274a3cec-01.jpeg" alt="" loading="lazy" /></figure>
 <p>You opened Xcode, built a beautiful SwiftUI screen in an afternoon, and thought: this is easy.</p>
 <blockquote><p>Fast-forward a few months into a real project and that same screen now needs form validation, API calls, loading states, error handling, navigation, analytics, deep links, offline support, and retry logic — and suddenly your ViewModel has 1,500 lines, your View is doing things it was never supposed to do, and <strong>debugging feels like archaeology.</strong></p></blockquote>
 <p>If that sounds familiar, you’re not alone. This is the most common growing pain in iOS development, and it almost always comes from one root cause: focusing on the UI instead of the state.</p>
@@ -722,8 +722,8 @@ View          → Render state. Nothing else.</code></pre>
     </item>
     <item>
       <title>How to Add an Activity Indicator in SwiftUI: The Complete Guide (All Methods)</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html</guid>
+      <link>https://hiakash.com/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/how-to-add-an-activity-indicator-in-swiftui-the-complete-guide-all-methods-59533875d2db.html</guid>
       <pubDate>Mon, 15 Jun 2026 10:01:05 +0000</pubDate>
       <description>You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user…</description>
       <content:encoded><![CDATA[<p>You’re building a SwiftUI app. The user taps “Load Data.” Nothing visually happens for two seconds while your network call runs. The user taps again. And again. They assume the app is frozen.</p>
@@ -1095,8 +1095,8 @@ defer { isLoading = false }
     </item>
     <item>
       <title>SwiftUI Text Alignment Not Working? Here’s Why (And How to Fix It)</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/swiftui-text-alignment-not-working-heres-why-and-how-to-fix-it-8adb06dfbb80.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/swiftui-text-alignment-not-working-heres-why-and-how-to-fix-it-8adb06dfbb80.html</guid>
+      <link>https://hiakash.com/blog/swiftui-text-alignment-not-working-heres-why-and-how-to-fix-it-8adb06dfbb80.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/swiftui-text-alignment-not-working-heres-why-and-how-to-fix-it-8adb06dfbb80.html</guid>
       <pubDate>Mon, 15 Jun 2026 08:20:57 +0000</pubDate>
       <description>You’ve been there. You add .multilineTextAlignment(.center) to a Text view, run the app, and nothing changes. The text sits exactly where…</description>
       <content:encoded><![CDATA[<p>You’ve been there. You add .multilineTextAlignment(.center) to a Text view, run the app, and nothing changes. The text sits exactly where it was. You try wrapping it differently, stacking modifiers, restarting Xcode. Still nothing.</p>
@@ -1217,8 +1217,8 @@ Stack alignment        = aligns CHILDREN</code></pre>
     </item>
     <item>
       <title>9 Swift Modern Concurrency Interview Scenarios Every iOS Engineer Should Know</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html</guid>
+      <link>https://hiakash.com/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/9-swift-modern-concurrency-interview-scenarios-every-ios-engineer-should-know-c711e6832f2d.html</guid>
       <pubDate>Tue, 09 Jun 2026 15:07:31 +0000</pubDate>
       <description>Nine real iOS interview scenarios — explained using a school, not a textbook.</description>
       <content:encoded><![CDATA[<p>You’re in the interview.</p>
@@ -1683,14 +1683,14 @@ class FeedViewModel: ObservableObject {
 <li>Continuation → one value</li>
 </ul>
 <h2>The Whiteboard Cheat Sheet</h2>
-<figure><img src="https://iosdevakash.github.io/hiakash-site/assets/blog/c711e6832f2d-01.png" alt="" loading="lazy" /></figure>
+<figure><img src="https://hiakash.com/assets/blog/c711e6832f2d-01.png" alt="" loading="lazy" /></figure>
 <p>#Swift · #iOS Development · #Swift Concurrency · #Async #Await · #Actors · #TaskGroup · #Mobile Development · #iOS Interview · #SwiftUI · #UIKit</p>
 <p><strong>Want to stay updated whenever I drop a new guide?</strong> Click the <strong>Follow</strong> button at the top of this page or subscribe to email alerts so you never miss an execution-ready technical breakdown!</p>]]></content:encoded>
     </item>
     <item>
       <title>The Ultimate iOS Interview Question Bank for Swift Developers — Bonus Part 7</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-swift-developers-bonus-part-7-188cd89b641a.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-swift-developers-bonus-part-7-188cd89b641a.html</guid>
+      <link>https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-swift-developers-bonus-part-7-188cd89b641a.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-swift-developers-bonus-part-7-188cd89b641a.html</guid>
       <pubDate>Fri, 05 Jun 2026 09:09:07 +0000</pubDate>
       <description>Mobile System Design | Offline-First Architecture | Feed Systems | Chat Systems | Large-Scale iOS Architecture | Scaling SwiftUI…</description>
       <content:encoded><![CDATA[<p><strong>Mobile System Design | Offline-First Architecture | Feed Systems | Chat Systems | Large-Scale iOS Architecture | Scaling SwiftUI Applications | Performance at Scale</strong></p>
@@ -1937,8 +1937,8 @@ class FeedViewModel: ObservableObject {
     </item>
     <item>
       <title>The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html</guid>
+      <link>https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-6-mobile-system-design-96363ce2bf5e.html</guid>
       <pubDate>Fri, 29 May 2026 11:23:52 +0000</pubDate>
       <description>The Ultimate iOS Interview Question Bank for Developers (Bonus Part 6 – Mobile System Design)</description>
       <content:encoded><![CDATA[<h2>The Ultimate iOS Interview Question Bank for Swift Developers — Bonus Part 6</h2>
@@ -2099,8 +2099,8 @@ class FeedViewModel: ObservableObject {
     </item>
     <item>
       <title>The Ultimate iOS Interview Question Bank for Developers (Bonus Part 5)</title>
-      <link>https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-5-b7f4ef8aa352.html</link>
-      <guid isPermaLink="true">https://iosdevakash.github.io/hiakash-site/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-5-b7f4ef8aa352.html</guid>
+      <link>https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-5-b7f4ef8aa352.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/the-ultimate-ios-interview-question-bank-for-developers-bonus-part-5-b7f4ef8aa352.html</guid>
       <pubDate>Fri, 29 May 2026 11:21:26 +0000</pubDate>
       <description>The Ultimate iOS Interview Question Bank for Developers (Bonus Part 5)</description>
       <content:encoded><![CDATA[<h2>The Ultimate iOS Interview Question Bank for Swift Developers — Part 5</h2>
