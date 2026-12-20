@@ -6,7 +6,290 @@
     <atom:link href="https://hiakash.com/feed.xml" rel="self" type="application/rss+xml" />
     <description>SwiftUI, Swift Concurrency, iOS interview prep, Xcode and AI coding workflows, written by Akash Shindhe.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 05 Jul 2026 08:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Getting Started with StaffReady</title>
+      <link>https://hiakash.com/blog/staffready-getting-started.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-getting-started.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>What StaffReady is, which track to pick, which study plan fits your calendar, and what a first session should look like.</description>
+      <content:encoded><![CDATA[<h2>Getting Started with StaffReady</h2>
+<p>StaffReady is a free iOS app for senior iOS and AI engineering interviews, with 800+ interview questions across the iOS and AI tracks. Every one comes at three depths: a one-liner, a simple answer, and a full answer with the implementation detail. It runs on iPhone, iPad and Mac.</p>
+<p>This guide is about the first ten minutes, so you are not staring at a syllabus wondering where to start.</p>
+
+<h2>Before you open it</h2>
+<ul>
+  <li>It is free. There is no subscription to trial.</li>
+  <li>No account is needed. You install it and start reading.</li>
+  <li>The learning content is bundled with the app, so it works without a signal. That matters more than it sounds: the train is where most of this reading happens.</li>
+  <li>Your notes, bookmarks and progress stay on your device.</li>
+</ul>
+<p>Get it from the <a href="https://apps.apple.com/in/app/staffready-tech-interviews/id6825426687">App Store listing</a>.</p>
+
+<h2>Pick a track</h2>
+<p>There are two: <strong>iOS Engineering</strong> and <strong>AI Engineering</strong>.</p>
+<p>iOS covers Swift, SwiftUI and UIKit, memory management, concurrency, app architecture and iOS system design. AI covers GenAI, agentic AI and RAG. Both live in the same app, so if your next loop turns out to be for an AI platform team, you switch tracks rather than installing something else.</p>
+
+<h2>Choose a study plan</h2>
+<p>There are three roadmaps and they are about your calendar, not your ambition:</p>
+<ul>
+  <li><strong>4-Week Foundation</strong> when the interview is a month out and you want real understanding.</li>
+  <li><strong>7-Day Intensive</strong> when the loop landed on next week.</li>
+  <li><strong>24-Hour Final Review</strong> when it is tomorrow and you need to sound like yourself again.</li>
+</ul>
+
+<h2>Take the first session</h2>
+<p>Open the syllabus, pick one part, and take a single question all the way down:</p>
+<ol>
+  <li>Read the one-liner. That is your check that you have the idea at all.</li>
+  <li>Read the simple answer, then close it and say it out loud in your own words.</li>
+  <li>Only then read the full answer, with the trade-offs and the edge cases.</li>
+</ol>
+<p>The gap between what you said out loud and the full answer is the useful part. It is also the part most people skip, because reading the full answer feels like progress.</p>
+<p>One question done properly beats ten skimmed. Ten minutes is a real session.</p>
+
+<h2>Find your way around</h2>
+<p>The tab bar at the bottom of the app has Systems, Questions, Voice Study, Jobs and More. You will spend most of your first week in Questions. Voice Study is worth a look on day one just to hear what a model answer sounds like at speaking pace.</p>
+
+<h2>Day two</h2>
+<p>Come back to the same part and read only the one-liners. Then take one question into Rapid Practice, answer it out loud for 30 to 60 seconds, and reveal the model answer. That is the whole loop: read, say it, check it.</p>
+<p>Next: <a href="staffready-study-syllabus.html">working through a syllabus without losing the thread</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>How to Work Through a Syllabus Without Losing the Thread</title>
+      <link>https://hiakash.com/blog/staffready-study-syllabus.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-study-syllabus.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>How the Interview Syllabus is laid out, what Senior Readiness tells you, and how to use the To Learn, Saved and Review filters.</description>
+      <content:encoded><![CDATA[<h2>How to Work Through a Syllabus Without Losing the Thread</h2>
+<p>The Interview Syllabus is the spine of StaffReady. It is a structured list of parts, and each part holds questions. That is all it is, and that is why it works: the hard part of interview prep is not finding material, it is coming back to the same material on a Tuesday evening when you are tired.</p>
+
+<h2>Read Senior Readiness as a rough map, not a grade</h2>
+<p>The top of the syllabus shows a Senior Readiness percentage, with counts under it for questions to learn, saved, and in review. Treat the percentage as a map of how much of the syllabus you have been through, not as a prediction about the interview. You can know a topic and still have a bad day in the room.</p>
+
+<h2>Work one part at a time</h2>
+<p>Each part is a topic with its own questions, and the syllabus shows which one you are currently on with a Continue button beside it. The temptation is to jump to whatever feels weakest. Do that in the last week, not in the first. Early on, work the parts in order and let the structure do the planning.</p>
+
+<h2>Use the three filters differently</h2>
+<ul>
+  <li><strong>To Learn</strong> is your working set. Questions you have not marked as done yet.</li>
+  <li><strong>Saved</strong> is the short list. If a question caught you out, save it. That list becomes your final review.</li>
+  <li><strong>Review</strong> is the second pass, for questions you have been through once and want to hear again.</li>
+</ul>
+<p>The useful habit is to save sparingly. If everything is saved, nothing is.</p>
+
+<h2>Let Continue do the remembering</h2>
+<p>You do not have to remember where you stopped. The syllabus keeps your place and Continue takes you back to it. The point of a structured syllabus is that the app carries the plan and you carry the attention.</p>
+
+<h2>Move to the industry tracks when the fundamentals are settled</h2>
+<p>Below the syllabus there are industry tracks: fintech and banking, OTT and media streaming, social media and community, ride-sharing and navigation, e-commerce and marketplaces, health and fitness, AI-native chat and agentic apps, productivity and local-first tools, and real-time comms and VoIP. Each holds questions shaped by how that industry actually builds software.</p>
+<p>Save these for when you know which company you are talking to. A fintech loop asks about ledgers, idempotency and reconciliation. A media loop asks about buffering, bitrates and playback state. The same fundamentals, wearing different clothes.</p>
+
+<h2>A realistic week</h2>
+<p>One part per sitting, three or four sittings a week, with the one-liners re-read before each new part. That is enough to move through a syllabus without turning it into a second job.</p>
+<p>Next: <a href="staffready-three-answer-depths.html">the three answer depths, and when to use each</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>The Three Answer Depths, and When to Use Each</title>
+      <link>https://hiakash.com/blog/staffready-three-answer-depths.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-three-answer-depths.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>Why every question in StaffReady has three answers, which one belongs in which moment, and why reading only the longest one is a mistake.</description>
+      <content:encoded><![CDATA[<h2>The Three Answer Depths, and When to Use Each</h2>
+<p>Every one of the 800+ questions across the iOS and AI tracks has three answers. They are not difficulty levels. They are for three different moments in your preparation, and using them in the wrong order is the most common way to waste a study session.</p>
+
+<h2>Depth one: the one-liner</h2>
+<p>One line that captures the idea. Its job is a fast check: do you know what this thing is, and why it exists? Read a run of one-liners and you can tell in five minutes which parts of a syllabus you actually remember.</p>
+<p>Use it the week of the interview, and at the start of any session as a warm-up.</p>
+
+<h2>Depth two: the simple answer</h2>
+<p>Plain language, no jargon, the version you would say out loud first. This is the depth that most closely matches what an interviewer hears in the first thirty seconds of your answer.</p>
+<p>Use it to practise speaking. Read it once, close it, say it in your own words. If you cannot get through it without looking, you do not have the shape of the answer yet.</p>
+
+<h2>Depth three: the full answer</h2>
+<p>The same answer with the implementation detail: how it works underneath, the trade-offs, the edge cases, and the follow-up an experienced interviewer will reach for. This is where senior and staff level answers separate from competent ones.</p>
+<p>Use it after you have said the simple version out loud, so the detail has somewhere to attach.</p>
+
+<h2>The order matters</h2>
+<p>Reading the full answer first feels productive and teaches very little. You recognise the reasoning while you read it and mistake that recognition for recall. The sequence that works is:</p>
+<ol>
+  <li>One-liner to confirm you know the shape.</li>
+  <li>Simple answer spoken out loud, from memory.</li>
+  <li>Full answer to fill the gaps you just exposed.</li>
+</ol>
+
+<h2>Where the depths show up in Voice Study</h2>
+<p>In Voice Study a question opens with two tabs, <strong>Key Points</strong> and <strong>Detailed Answer</strong>, and a Full script section that holds the answer script to speak in this flow. That is the same idea in spoken form: key points to hold the structure, the detailed answer to hear it at length, and the script to speak through.</p>
+<p>Practise with the key points, listen to the script, then say it without either.</p>
+
+<h2>The week of the interview</h2>
+<p>Switch to one-liners only. You are not learning anything new seven days out. You are checking what is still there and repairing the parts that are not. Save the full answers for the two or three questions you keep getting wrong.</p>
+<p>Next: <a href="staffready-rapid-practice-streaks.html">rapid practice and streaks</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Audio Study: Turning a Commute into Revision</title>
+      <link>https://hiakash.com/blog/staffready-audio-study.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-audio-study.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>How audio narration works in StaffReady, what the speed control and timer are for, and how to build a listening habit that survives a commute.</description>
+      <content:encoded><![CDATA[<h2>Audio Study: Turning a Commute into Revision</h2>
+<p>Some revision is possible while walking, driving or washing up, and some is not. Listening is. StaffReady has a Listen screen that reads supported questions and answers out loud, so the dead time in a day can carry part of the load.</p>
+
+<h2>What the screen does</h2>
+<p>Open Listen and the app shows the question you are on, with its topic above it and a speed control, a timer and a Stop button below. You can jump back to the previous question or forward to the next one, and switch between all topics or one topic at a time. The current passage is shown on screen with a short excerpt, so you can see where the narration is even if you are not reading it.</p>
+<p>Not every question has narration. The app narrates supported questions and explanations, so treat audio as a way to cover the material again, not as a replacement for the reading pass.</p>
+
+<h2>Playback keeps going when the screen goes off</h2>
+<p>Background audio playback means the narration continues while you use another app or lock the phone, with controls on the lock screen. That is the whole point: the phone stays in your pocket and the material keeps coming.</p>
+
+<h2>Leave the speed alone for a week</h2>
+<p>The speed control goes above normal rate, and it is tempting to push it to the top on day one. Don't. Spoken technical material at high speed turns into sound rather than meaning. Listen at normal speed until a topic feels familiar, then use the speed control to get through material you already know.</p>
+
+<h2>Use the timer as a boundary</h2>
+<p>The timer is a useful way to make listening finite. Set a window for a commute leg, listen, and stop when it ends. A fixed window is easier to repeat tomorrow than an open-ended session.</p>
+
+<h2>A habit that survives</h2>
+<ul>
+  <li>Pick one topic before you leave, not during the walk.</li>
+  <li>Start Listen, lock the phone, and put it away.</li>
+  <li>When you get where you are going, note the one thing you would have said wrong.</li>
+  <li>That note goes on <a href="staffready-the-wall.html">The Wall</a> when you next open the app.</li>
+</ul>
+<p>Two commute legs a day is a real amount of revision that costs no extra time.</p>
+<p>Next: <a href="staffready-voice-study.html">voice study, for rehearsing out loud</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Voice Study: Rehearse the Answer Before You Give It</title>
+      <link>https://hiakash.com/blog/staffready-voice-study.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-voice-study.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>How Voice Study lays out key points, the detailed answer and the script, and how to rehearse an answer without memorising someone else's words.</description>
+      <content:encoded><![CDATA[<h2>Voice Study: Rehearse the Answer Before You Give It</h2>
+<p>Most interview prep is reading. Interviews are speaking. The gap between those two is where good candidates sound uncertain, and it closes with rehearsal, not with more reading.</p>
+<p>Voice Study is the part of StaffReady built for that. It puts the answer in the shape you need to speak it.</p>
+
+<h2>What is on the screen</h2>
+<p>Open Voice Study and the question sits at the top, with its topic above it and a play state that reads Paused until you start. Under the question there are two tabs, <strong>Key Points</strong> and <strong>Detailed Answer</strong>, and a section called Full script that holds the answer script to speak in this flow. The Listen button reads it out. Previous and Next move between questions, and Clear resets the current attempt.</p>
+
+<h2>Key points first, script second</h2>
+<p>The key points are the skeleton: the three or four beats your answer has to hit. Read them, look away, and say the answer from those beats alone. Do that before you listen to the script.</p>
+<p>Then listen to the script and notice what you left out. Not the wording, the substance: the trade-off you skipped, the failure mode you forgot, the second approach you never mentioned.</p>
+
+<h2>Do not memorise the script</h2>
+<p>A memorised answer sounds memorised, and it collapses the moment an interviewer asks a follow-up. The script is there to show you the shape and the level of detail, not to be recited. Your version, in your own words, with one detail missing, is stronger than a recital.</p>
+
+<h2>A rehearsal loop that takes four minutes</h2>
+<ol>
+  <li>Read the key points. Look away.</li>
+  <li>Say the answer out loud. Time yourself without being precious about it.</li>
+  <li>Listen to the script once.</li>
+  <li>Clear, and say it again with the one thing you missed.</li>
+</ol>
+<p>Two questions a sitting is enough. This is the slowest and most useful part of the app.</p>
+
+<h2>Where it fits with the rest</h2>
+<p>Use <a href="staffready-three-answer-depths.html">the three depths</a> to understand the answer, Voice Study to speak it, and <a href="staffready-rapid-practice-streaks.html">Rapid Practice</a> to test whether you can produce it cold. Voice Study sits in the middle for a reason: it is the bridge between knowing and answering.</p>
+<p>Next: <a href="staffready-rapid-practice-streaks.html">rapid practice and streaks</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Rapid Practice and Streaks: Building a Daily Habit</title>
+      <link>https://hiakash.com/blog/staffready-rapid-practice-streaks.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-rapid-practice-streaks.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>How Rapid Practice runs a question under time pressure, how saved questions feed a final review, and how to make a daily habit stick.</description>
+      <content:encoded><![CDATA[<h2>Rapid Practice and Streaks: Building a Daily Habit</h2>
+<p>There is a specific feeling in an interview when you know the answer but cannot get it out in order. Rapid Practice is designed to produce that feeling on purpose, in private, until it stops happening.</p>
+
+<h2>How a rep works</h2>
+<p>Rapid Practice gives you one question at a time, with a practice scope shown at the top, for example a single part such as resilient networking and API architecture. The instruction is the important part: try to answer out loud for 30 to 60 seconds before revealing the model answer. Then you press Reveal Answer and read what you missed. Previous and Next move through the set.</p>
+<p>The 30 to 60 second window is not arbitrary. It is roughly how long you get to make a first impression on a technical answer. If you are still circling at sixty seconds, the structure is missing, not the knowledge.</p>
+
+<h2>Do the out-loud part properly</h2>
+<p>It is easy to think an answer instead of saying it. Thinking is faster and much more forgiving: you skip transitions, you never have to name the trade-off, and you never hear yourself hesitate. Say it out loud, even quietly, even on a walk. The hesitation is the data.</p>
+
+<h2>Save what caught you out</h2>
+<p>Questions can be bookmarked, and the syllabus keeps a Saved filter for them. Use it as a short list, not an archive: the five or six questions that keep going wrong. In the last two days before an interview, the saved list is your entire revision plan.</p>
+
+<h2>Streaks are a nudge, not a score</h2>
+<p>StaffReady keeps a reading streak, a count of the days you have studied. The point of it is to make skipping a day feel like breaking something, which is exactly what you want in the middle of a job search when the days blur together.</p>
+<p>Do not chase the number. A ten minute session that keeps the streak alive is worth more than a four hour session on Sunday that leaves you too tired to open it on Monday.</p>
+
+<h2>A week that fits around a job</h2>
+<ul>
+  <li>Three weekdays: one part of the syllabus, two questions taken all the way down.</li>
+  <li>Two commute legs: <a href="staffready-audio-study.html">audio</a>, one topic.</li>
+  <li>One sitting of Rapid Practice: five questions, out loud, revealed.</li>
+  <li>Sunday: the saved list, and nothing new.</li>
+</ul>
+<p>Next: <a href="staffready-the-wall.html">The Wall, for the things you keep forgetting</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>The Wall: Sticky Notes, Mnemonics, Flow Steps and Code Snippets</title>
+      <link>https://hiakash.com/blog/staffready-the-wall.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-the-wall.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>What The Wall holds in StaffReady, four ways to use it, and why a small personal board beats another long document.</description>
+      <content:encoded><![CDATA[<h2>The Wall: Sticky Notes, Mnemonics, Flow Steps and Code Snippets</h2>
+<p>Every interview has a handful of things that will not stay in your head: a mnemonic, the order of steps in a retry chain, a two-line code snippet you always get slightly wrong. They are too small for a syllabus and too specific for a book. The Wall is for those.</p>
+
+<h2>Four kinds of note</h2>
+<ul>
+  <li><strong>Sticky notes.</strong> The short reminder: a definition in your own words, a phrase you want to use, a warning to yourself.</li>
+  <li><strong>Mnemonics.</strong> The order of a pipeline, the layers of a cache, the steps in a handshake. Anything you will otherwise reconstruct badly under pressure.</li>
+  <li><strong>Flow steps.</strong> The sequence of a request as it moves through your system, written as steps rather than as prose, because that is how you will say it out loud.</li>
+  <li><strong>Code snippets.</strong> The four lines of Swift you keep half-remembering. Write them once, correctly, and stop guessing.</li>
+</ul>
+
+<h2>Why a board beats a document</h2>
+<p>A document grows. A board stays small, and small is the point: it is the set of things you personally keep losing, not a second syllabus. If it fills up, it stops being useful.</p>
+
+<h2>How to use it</h2>
+<p>The habit that works is one note per session. At the end of a sitting, add the single thing you got wrong. Over two weeks you end up with a page that is specific to you, and a final review that takes five minutes instead of an hour.</p>
+<p>Notes are stored with your other local data and stay on your device, so write freely. Half-formed notes are more useful than tidy ones.</p>
+
+<h2>What to do with it before an interview</h2>
+<p>Read the whole wall once, out loud, the evening before. Not to memorise it, but to remind yourself of the things you already know and would otherwise forget to say.</p>
+<p>Next: <a href="staffready-jobs-feed-resume-studio.html">the jobs feed and resume studio</a>.</p>]]></content:encoded>
+    </item>
+
+    <item>
+      <title>The Jobs Feed and Resume Studio: From Prep to Application</title>
+      <link>https://hiakash.com/blog/staffready-jobs-feed-resume-studio.html</link>
+      <guid isPermaLink="true">https://hiakash.com/blog/staffready-jobs-feed-resume-studio.html</guid>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 +0000</pubDate>
+      <description>How the Engineering Jobs feed in StaffReady is laid out, what the filters do, and how Smart Resume Studio checks your resume before you apply.</description>
+      <content:encoded><![CDATA[<h2>The Jobs Feed and Resume Studio: From Prep to Application</h2>
+<p>Preparation and applying are usually two different tools and two different moods. StaffReady puts the jobs feed inside the app, next to the material you are revising, so a role you find can be matched against what you can actually talk about.</p>
+
+<h2>What a listing shows</h2>
+<p>The Engineering Jobs screen lists roles as cards. Each card carries the company, the role title, how long ago it was posted, the location, the seniority and a set of stack tags, with a short summary you can expand and an Apply button. A bookmark on each card saves it.</p>
+<p>The filters across the top are All Filters, Saved, Remote and Senior. Saved is your shortlist, Remote cuts to distributed roles, and Senior removes the roles that would be a step sideways.</p>
+
+<h2>Read the summary before you apply</h2>
+<p>The summary is short by design. Use it to decide whether the role is worth a proper look, not to decide whether you are qualified. The stack tags are the fastest signal: if the role is Swift and UIKit and you have spent two years in SwiftUI, that is a conversation to have with yourself before you spend an evening on the application.</p>
+
+<h2>Smart Resume Studio</h2>
+<p>At the top of the jobs feed there is a resume studio. Upload your resume and it gives you an ATS score, an AI rewrite, themes and custom question playlists. The score is a check, not a verdict: applicant tracking systems read for keywords and structure, and a low score usually means the resume is written for a human and parsed badly, not that the experience is wrong.</p>
+<p>The useful loop is: read the role, run the resume against it, fix the two or three things that were missing, then apply.</p>
+
+<h2>Tie it back to the prep</h2>
+<p>When a listing names something you cannot answer confidently, that is your next study session, not a reason to skip the role. Take the topic, find it in the syllabus or an industry track, and do one question at all three depths. By the time the call comes you have an answer for that exact thing.</p>
+
+<h2>A short routine</h2>
+<ul>
+  <li>Once a week, open the feed and save three roles worth a shot.</li>
+  <li>Run the resume check against the one you want most.</li>
+  <li>Take the gap you found into <a href="staffready-rapid-practice-streaks.html">Rapid Practice</a>.</li>
+  <li>Apply when the answer feels boring to give, which is when it is ready.</li>
+</ul>
+<p>Back to <a href="https://hiakash.com/staffready.html">the StaffReady page</a>.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Before You Buy More Claude Code Credits, Read This</title>
       <link>https://hiakash.com/blog/before-you-buy-more-claude-code-credits-read-this-b1811c260e7d.html</link>

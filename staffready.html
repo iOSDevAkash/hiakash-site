@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StaffReady: Tech Interviews, Free iOS Interview Prep | HiAkash</title>
+  <meta name="description" content="StaffReady is a free iOS app for senior iOS and AI engineering interviews: every answer at three depths, audio and voice study, rapid practice, diagrams, a jobs feed and a resume check." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:title" content="StaffReady: Tech Interviews, Free iOS Interview Prep | HiAkash" />
+  <meta property="og:description" content="StaffReady is a free iOS app for senior iOS and AI engineering interviews: every answer at three depths, audio and voice study, rapid practice, diagrams, a jobs feed and a resume check." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hiakash.com/staffready" />
+  <meta property="og:image" content="https://hiakash.com/assets/staffready/og-staffready.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="StaffReady: Tech Interviews, Free iOS Interview Prep | HiAkash" />
+  <meta name="twitter:description" content="StaffReady is a free iOS app for senior iOS and AI engineering interviews: every answer at three depths, audio and voice study, rapid practice, diagrams, a jobs feed and a resume check." />
+  <meta name="twitter:image" content="https://hiakash.com/assets/staffready/og-staffready.jpg" />
+  <link rel="alternate" type="application/rss+xml" title="HiAkash - Engineering Notes" href="https://hiakash.com/feed.xml" />
+  <link rel="canonical" href="https://hiakash.com/staffready" />
+  <link rel="stylesheet" href="assets/styles.css" />
+  <style>
+    .sr-frame { background: var(--color-card); border: 1.5px solid var(--color-border); padding: .75rem; box-shadow: var(--shadow-brutal); }
+    .sr-frame img { display: block; width: 100%; height: auto; border-radius: 4px; }
+    .sr-frame figcaption { font-size: .8125rem; color: var(--color-muted-foreground); padding: .75rem .25rem .25rem; }
+    .sr-row { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+    @media (min-width: 900px) { .sr-row { grid-template-columns: 1.05fr .95fr; gap: 3rem; } }
+    .sr-row-rev .sr-media { order: -1; }
+    @media (min-width: 900px) { .sr-row-rev .sr-media { order: 0; } }
+    .sr-media img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 6px; }
+    .sr-shot-strip { display: flex; gap: 1rem; overflow-x: auto; padding: .25rem .25rem 1.25rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+    .sr-shot-strip figure { flex: 0 0 auto; margin: 0; width: 226px; scroll-snap-align: start; }
+    .sr-shot-strip img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 8px; }
+    .sr-shot-strip figcaption { font-size: .75rem; color: var(--color-muted-foreground); padding-top: .5rem; }
+    .sr-list { margin: 0 0 1.25rem; padding-left: 1.15rem; }
+    .sr-list li { font-size: 1rem; line-height: 1.65; color: var(--color-secondary); margin-bottom: .5rem; }
+    .sr-note { font-size: .9375rem; color: var(--color-muted-foreground); }
+    .section-header .eyebrow, .spotlight .eyebrow { align-self: flex-start; justify-self: start; }
+    .sr-cards-wide { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    @media (min-width: 768px) { .sr-cards-wide { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">HA</span>
+        <span>HiAkash</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="services.html">Services</a>
+        <a class="nav-link" href="case-studies.html">Case Studies</a>
+        <a class="nav-link" href="blog.html">Blog</a>
+        <a class="nav-link" href="resume.html">Resume</a>
+        <a class="nav-link" href="policy.html">App Support</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Toggle light/dark theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="index.html#contact">Say Hi</a>
+        <button class="mobile-menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="index.html">Home</a></li>
+          <li><a class="mobile-nav-link" href="index.html#about">About</a></li>
+          <li><a class="mobile-nav-link" href="services.html">Services</a></li>
+          <li><a class="mobile-nav-link" href="case-studies.html">Case Studies</a></li>
+          <li><a class="mobile-nav-link" href="blog.html">Blog</a></li>
+          <li><a class="mobile-nav-link" href="resume.html">Resume</a></li>
+          <li><a class="mobile-nav-link" href="policy.html">App Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">StaffReady &middot; Free iOS app</span>
+          <h1 class="hero-title">StaffReady: <span class="accent-text">Tech Interviews</span></h1>
+          <p class="hero-lead">
+            A free iOS app for senior iOS and AI engineering interviews. 800+ interview questions across the iOS and AI tracks, each at three depths, from a one-liner you can check in seconds to the full answer with the implementation detail.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://apps.apple.com/in/app/staffready-tech-interviews/id6825426687" target="_blank" rel="noopener noreferrer">
+              Download on the App Store
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#guides">How to use it</a>
+          </div>
+          <div class="hero-meta">
+            <div>
+              <span class="hero-stat-value">Free</span>
+              <span class="hero-stat-label">On the App Store</span>
+            </div>
+            <div>
+              <span class="hero-stat-value">800+</span>
+              <span class="hero-stat-label">Questions, both tracks</span>
+            </div>
+            <div>
+              <span class="hero-stat-value">iOS + AI</span>
+              <span class="hero-stat-label">Two engineering tracks</span>
+            </div>
+            <div>
+              <span class="hero-stat-value">Three depths</span>
+              <span class="hero-stat-label">For every question</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="sr-frame" style="margin:0;">
+          <img src="assets/staffready/voice-study.webp" srcset="assets/staffready/voice-study-640.webp 640w, assets/staffready/voice-study.webp 1270w" sizes="(min-width: 960px) 420px, 92vw" width="1270" height="760" alt="Voice Study in StaffReady, showing a model answer with key points and an answer script." />
+          <figcaption>Voice study: the key points, the answer script, and a button to hear it read out.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">The idea</span>
+          <h2 class="section-title">Senior interviews rarely fail on syntax</h2>
+        </div>
+        <div class="sr-row">
+          <div>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              They fail on the parts nobody writes down: how you explain a trade-off, how you structure an answer on the spot, how you describe a system you built years ago.
+            </p>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              StaffReady is built around that. You pick a track, work through a structured syllabus, and read each answer the way you would say it in the room. The questions are grouped into industry tracks too, so the material looks like the conversation you are actually walking into.
+            </p>
+            <ul class="sr-list">
+              <li>Fintech and banking</li>
+              <li>OTT and media streaming</li>
+              <li>Social media and community</li>
+              <li>Ride-sharing and navigation</li>
+              <li>E-commerce and marketplaces</li>
+              <li>Health, fitness and IoT</li>
+              <li>AI-native chat and agentic apps</li>
+              <li>Productivity, docs and local-first tools</li>
+              <li>Real-time comms, VoIP and camera</li>
+            </ul>
+          </div>
+          <div class="sr-media">
+            <img src="assets/staffready/diagrams.webp" srcset="assets/staffready/diagrams-640.webp 640w, assets/staffready/diagrams.webp 1270w" sizes="(min-width: 900px) 520px, 92vw" width="1270" height="760" loading="lazy" alt="A flow diagram answer in StaffReady, walking through error handling tiers step by step." />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Three depths</span>
+          <h2 class="section-title">Every question, three ways to answer it</h2>
+          <p class="section-subtitle">All 800+ questions across the iOS and AI tracks come at three depths. Start at the top and go deeper only when the shallow version stops being enough.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-kicker">Depth one</span>
+            <h3 class="card-title">The one-liner</h3>
+            <p class="card-body">A single line that tells you whether you have the idea. Enough to check yourself in seconds on the way into an interview.</p>
+          </article>
+          <article class="card">
+            <span class="card-kicker">Depth two</span>
+            <h3 class="card-title">The simple answer</h3>
+            <p class="card-body">Plain language, no jargon. The version you would say out loud first, before the interviewer asks you to go further.</p>
+          </article>
+          <article class="card">
+            <span class="card-kicker">Depth three</span>
+            <h3 class="card-title">The full answer</h3>
+            <p class="card-body">The same answer with the implementation detail, the trade-offs and the edge cases an interviewer will push on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Two tracks</span>
+          <h2 class="section-title">iOS engineering and AI engineering</h2>
+          <p class="section-subtitle">Both tracks sit in the same app, each with its own structured syllabus.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card-title">iOS Engineering</h3>
+            <p class="card-body">Swift, SwiftUI and UIKit, memory management, concurrency, app architecture and iOS system design. From the fundamentals to the design discussion at the end of a senior loop.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">AI Engineering</h3>
+            <p class="card-body">GenAI, agentic AI and RAG, for engineers moving into AI roles or interviewing for teams that build with models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Study plans</span>
+          <h2 class="section-title">Pick a plan that fits the calendar</h2>
+          <p class="section-subtitle">A roadmap turns the syllabus into a schedule, whether you have a month or an evening.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3 class="card-title">4-Week Foundation</h3>
+            <p class="card-body">A structured pass through the core material, for when the interview is far enough away to build real understanding.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">7-Day Intensive</h3>
+            <p class="card-body">The important topics in a shorter window, for a loop that landed on next week's calendar.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">24-Hour Final Review</h3>
+            <p class="card-body">A refresh of the key concepts for the night before, when all you need is to sound like yourself again.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">In the app</span>
+          <h2 class="section-title">Everything that comes with it</h2>
+          <p class="section-subtitle">Reading is one way to use it. These are the others.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3 class="card-title">Audio learning</h3>
+            <p class="card-body">Audio narration reads supported questions and answers out loud, with background playback and controls on the lock screen. A commute counts as study time.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Voice study</h3>
+            <p class="card-body">Voice study with the AI copilot shows the key points and a full answer script, with a Listen button, so you rehearse the answer instead of only reading it.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Rapid practice</h3>
+            <p class="card-body">Answer out loud for 30 to 60 seconds, then reveal the model answer and see what you left out. Calm under pressure is a skill you can drill.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Saved questions</h3>
+            <p class="card-body">Bookmark the questions you keep fumbling and come back to them from the Saved filter instead of scrolling the syllabus again.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Reading streaks</h3>
+            <p class="card-body">A reading streak keeps a count of the days you have studied, so twenty minutes a day shows up as a number that is hard to break.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Home Screen widgets</h3>
+            <p class="card-body">Widgets put StaffReady on the Home Screen, so the next session is one tap away instead of one good intention away.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">The Wall</h3>
+            <p class="card-body">A board for the things you want to remember: sticky notes, mnemonics, flow steps and code snippets, all in one place.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Interactive diagrams</h3>
+            <p class="card-body">Answers carry diagrams for the messy parts: architecture flows, memory layouts, state machines and trees, rendered natively with tap to expand and pinch to zoom.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Improve Q&amp;A</h3>
+            <p class="card-body">Improve Q&amp;A sits with the answers, for taking a question past the model answer and making the reply your own.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Reading themes</h3>
+            <p class="card-body">Themes from paper to true black, including a high contrast option, because a long reading session should look the way you want it to.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Daily tech brief</h3>
+            <p class="card-body">Short tech news summaries with their sources, saved inside the app, for the part of the interview where you are asked what you have been reading.</p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Offline and private</h3>
+            <p class="card-body">The content is bundled with the app, so it works without a signal. No account needed, and your notes, bookmarks and progress stay on your device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Jobs</span>
+          <h2 class="section-title">A jobs feed next to your prep</h2>
+          <p class="section-subtitle">Engineering roles in the same app, with filters for remote and senior, and a resume check before you apply.</p>
+        </div>
+        <div class="sr-row sr-row-rev">
+          <div>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              The jobs feed lists engineering roles with the company, the location, the seniority and the stack, plus a short summary and an Apply button. Save the ones worth a shot and they stay in your saved list.
+            </p>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              Smart Resume Studio sits at the top of the feed. Upload your resume for an ATS score and an AI rewrite, with themes and custom question playlists.
+            </p>
+            <a class="btn btn-outline" href="blog/staffready-jobs-feed-resume-studio.html">How to use the jobs feed</a>
+          </div>
+          <div class="sr-media">
+            <img src="assets/staffready/jobs-feed.webp" srcset="assets/staffready/jobs-feed-640.webp 640w, assets/staffready/jobs-feed.webp 1270w" sizes="(min-width: 900px) 520px, 92vw" width="1270" height="760" loading="lazy" alt="The Engineering Jobs feed in StaffReady, showing role cards, filters and the Smart Resume Studio." />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Screens</span>
+          <h2 class="section-title">Inside the app</h2>
+          <p class="section-subtitle">Real screens from the App Store listing. Scroll sideways.</p>
+        </div>
+        <div class="sr-shot-strip">
+          <figure><img src="assets/staffready/shot-syllabus.webp" width="415" height="900" loading="lazy" alt="The Interview Syllabus with Senior Readiness, study roadmap and industry tracks." /><figcaption>Syllabus</figcaption></figure>
+          <figure><img src="assets/staffready/shot-voice-study.webp" width="415" height="900" loading="lazy" alt="Voice Study screen with key points and an answer script." /><figcaption>Voice study</figcaption></figure>
+          <figure><img src="assets/staffready/shot-jobs.webp" width="415" height="900" loading="lazy" alt="Engineering Jobs screen with role cards, filters and the Smart Resume Studio." /><figcaption>Jobs feed</figcaption></figure>
+          <figure><img src="assets/staffready/shot-diagram.webp" width="415" height="900" loading="lazy" alt="A flow diagram answer showing a retry decision tree." /><figcaption>Diagrams</figcaption></figure>
+          <figure><img src="assets/staffready/shot-tech-brief.webp" width="415" height="900" loading="lazy" alt="The daily tech brief with a short news summary and its source." /><figcaption>Tech brief</figcaption></figure>
+          <figure><img src="assets/staffready/shot-rapid-practice.webp" width="415" height="900" loading="lazy" alt="Rapid Practice asking for a 30 to 60 second answer before revealing the model answer." /><figcaption>Rapid practice</figcaption></figure>
+          <figure><img src="assets/staffready/shot-listen.webp" width="415" height="900" loading="lazy" alt="The Listen screen with the current question, speed control and timer." /><figcaption>Listen</figcaption></figure>
+          <figure><img src="assets/staffready/shot-industry-tracks.webp" width="415" height="900" loading="lazy" alt="The industry track list, from fintech to real-time comms." /><figcaption>Industry tracks</figcaption></figure>
+          <figure><img src="assets/staffready/shot-themes.webp" width="415" height="900" loading="lazy" alt="The theme picker with paper, sepia, sage, dusk, night and high contrast options." /><figcaption>Reading themes</figcaption></figure>
+          <figure><img src="assets/staffready/shot-full-answer.webp" width="415" height="900" loading="lazy" alt="A full answer with a sequence diagram between two agents." /><figcaption>The full answer</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Guides</span>
+          <h2 class="section-title">How to use it</h2>
+          <p class="section-subtitle">Short guides for each part of the app, written from what the app actually does.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-getting-started.html" style="color:inherit;text-decoration:none;">Getting Started with StaffReady</a></h3>
+            <p class="card-body">What the app is, which track to pick, which study plan fits your calendar, and what a first session should look like.</p>
+            <a class="card-link" href="blog/staffready-getting-started.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-study-syllabus.html" style="color:inherit;text-decoration:none;">How to Work Through a Syllabus Without Losing the Thread</a></h3>
+            <p class="card-body">How the Interview Syllabus is laid out, what Senior Readiness actually tells you, and how to use the To Learn, Saved and Review filters.</p>
+            <a class="card-link" href="blog/staffready-study-syllabus.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-three-answer-depths.html" style="color:inherit;text-decoration:none;">The Three Answer Depths, and When to Use Each</a></h3>
+            <p class="card-body">Why every question has three answers, which one belongs in which moment, and the mistake of only ever reading the longest one.</p>
+            <a class="card-link" href="blog/staffready-three-answer-depths.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-audio-study.html" style="color:inherit;text-decoration:none;">Audio Study: Turning a Commute into Revision</a></h3>
+            <p class="card-body">How audio narration works, what the speed control and timer are for, and how to build a listening habit that survives a commute.</p>
+            <a class="card-link" href="blog/staffready-audio-study.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-voice-study.html" style="color:inherit;text-decoration:none;">Voice Study: Rehearse the Answer Before You Give It</a></h3>
+            <p class="card-body">How Voice Study lays out key points, the detailed answer and the script, and how to rehearse without memorising someone else's words.</p>
+            <a class="card-link" href="blog/staffready-voice-study.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-rapid-practice-streaks.html" style="color:inherit;text-decoration:none;">Rapid Practice and Streaks: Building a Daily Habit</a></h3>
+            <p class="card-body">How Rapid Practice runs a question under time pressure, how saved questions feed your final review, and how to make the daily habit stick.</p>
+            <a class="card-link" href="blog/staffready-rapid-practice-streaks.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-the-wall.html" style="color:inherit;text-decoration:none;">The Wall: Sticky Notes, Mnemonics, Flow Steps and Code Snippets</a></h3>
+            <p class="card-body">What The Wall holds, four ways people use it, and why a small personal board beats another long document.</p>
+            <a class="card-link" href="blog/staffready-the-wall.html">Read the guide &rarr;</a>
+          </article>
+          <article class="card card-interactive">
+            <div class="app-meta-row">
+              <span class="tag">Guide</span>
+            </div>
+            <h3 class="card-title"><a href="blog/staffready-jobs-feed-resume-studio.html" style="color:inherit;text-decoration:none;">The Jobs Feed and Resume Studio: From Prep to Application</a></h3>
+            <p class="card-body">How the Engineering Jobs feed is laid out, what the filters do, and how Smart Resume Studio checks your resume before you apply.</p>
+            <a class="card-link" href="blog/staffready-jobs-feed-resume-studio.html">Read the guide &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-bottom:none;">
+      <div class="container">
+        <div class="spotlight">
+          <div>
+            <span class="eyebrow" style="background:#27272A;border-color:#3F3F46;color:#60A5FA;">Free on the App Store</span>
+            <h2 class="section-title">StaffReady: Tech Interviews</h2>
+            <p>
+              Senior iOS and AI engineering interviews, on your phone. Every answer at three depths, with audio, voice study, rapid practice, diagrams and a jobs feed beside it all.
+            </p>
+            <p class="sr-note" style="color:#A1A1AA;margin-top:.5rem;">
+              Built by Akash Shindhe. More of his work is on the <a href="index.html" style="color:#FAFAFA;text-decoration:underline;">portfolio</a> and in the <a href="case-studies.html#staffready" style="color:#FAFAFA;text-decoration:underline;">StaffReady case study</a>.
+            </p>
+          </div>
+          <div class="spotlight-actions">
+            <a class="btn btn-accent" href="https://apps.apple.com/in/app/staffready-tech-interviews/id6825426687" target="_blank" rel="noopener noreferrer">App Store &nearr;</a>
+            <a class="btn btn-outline" href="support-url.html" style="border-color:#FAFAFA;color:#FAFAFA;background:transparent;">App Support</a>
+            <a class="btn btn-outline" href="policy.html#privacy" style="border-color:#FAFAFA;color:#FAFAFA;background:transparent;">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">HA</span>
+            <span>HiAkash</span>
+          </a>
+          <p class="footer-desc">
+            Custom iOS &amp; Web Software Solutions, Product Architecture, and Quality Assurance by Akash Shindhe.
+          </p>
+          <div class="footer-socials">
+            <a class="social-btn" href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer" aria-label="Book 1:1 with Akash Shindhe on Topmate">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </a>
+            <a class="social-btn" href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on Medium">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6.5" cy="12" r="4.5"/><ellipse cx="14.5" cy="12" rx="2.5" ry="4.25"/><ellipse cx="19.5" cy="12" rx="1" ry="3.75"/></svg>
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer" aria-label="Akash Shindhe on LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a class="social-btn" href="https://wa.me/918884030818?text=Hi%20Akash" target="_blank" rel="noopener noreferrer" aria-label="Chat with Akash on WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </a>
+            <a class="social-btn" href="mailto:ayshindhe@gmail.com" aria-label="Email Akash Shindhe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#portfolio">App Portfolio</a></li>
+            <li><a href="staffready.html">StaffReady</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="case-studies.html">Case Studies</a></li>
+            <li><a href="blog.html">Blog &amp; Creative</a></li>
+            <li><a href="feed.xml">RSS Feed</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Career</h3>
+          <ul class="footer-links">
+            <li><a href="resume.html">Hire Me / Resume</a></li>
+            <li><a href="https://flowcv.me/iosdevakash" target="_blank" rel="noopener noreferrer">FlowCV Profile</a></li>
+            <li><a href="https://www.linkedin.com/in/akashios/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@ayshindhe" target="_blank" rel="noopener noreferrer">Medium (@ayshindhe)</a></li>
+            <li><a href="https://topmate.io/hiakash" target="_blank" rel="noopener noreferrer">Topmate (1:1 &amp; Reviews)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">StaffReady</h3>
+          <ul class="footer-links">
+            <li><a href="staffready.html">The app</a></li>
+            <li><a href="support-url.html">App Support</a></li>
+            <li><a href="policy.html#faq">FAQ</a></li>
+            <li><a href="policy.html#privacy">Privacy Policy</a></li>
+            <li><a href="https://apps.apple.com/in/app/staffready-tech-interviews/id6825426687" target="_blank" rel="noopener noreferrer">App Store</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Made with &hearts; in India &middot; &copy; 2026 HiAkash (Akash Shindhe)</span>
+        <div class="footer-legal">
+          <a href="policy.html">Privacy Policy</a>
+          <a href="support-url.html">App Support</a>
+          <a href="mailto:ayshindhe@gmail.com">ayshindhe@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
