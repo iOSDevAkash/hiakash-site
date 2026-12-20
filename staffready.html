@@ -30,6 +30,9 @@
     .sr-row-rev .sr-media { order: -1; }
     @media (min-width: 900px) { .sr-row-rev .sr-media { order: 0; } }
     .sr-media img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 6px; }
+    .sr-widget { margin: 0; }
+    .sr-widget img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+    .sr-widget figcaption { font-size: .8125rem; color: var(--color-muted-foreground); padding-top: .875rem; text-align: center; max-width: 420px; margin: 0 auto; }
     .sr-shot-strip { display: flex; gap: 1rem; overflow-x: auto; padding: .25rem .25rem 1.25rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
     .sr-shot-strip figure { flex: 0 0 auto; margin: 0; width: 226px; scroll-snap-align: start; }
     .sr-shot-strip img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: 8px; }
@@ -261,12 +264,12 @@
             <p class="card-body">Bookmark the questions you keep fumbling and come back to them from the Saved filter instead of scrolling the syllabus again.</p>
           </article>
           <article class="card">
-            <h3 class="card-title">Reading streaks</h3>
-            <p class="card-body">A reading streak keeps a count of the days you have studied, so twenty minutes a day shows up as a number that is hard to break.</p>
+            <h3 class="card-title">Study filters</h3>
+            <p class="card-body">To Learn, Saved and Review split the syllabus by where you are with each question, so the next session does not start with a search.</p>
           </article>
           <article class="card">
-            <h3 class="card-title">Home Screen widgets</h3>
-            <p class="card-body">Widgets put StaffReady on the Home Screen, so the next session is one tap away instead of one good intention away.</p>
+            <h3 class="card-title">Senior Readiness</h3>
+            <p class="card-body">A readiness figure at the top of the syllabus shows how much you have been through, and how much is still waiting.</p>
           </article>
           <article class="card">
             <h3 class="card-title">The Wall</h3>
@@ -292,6 +295,30 @@
             <h3 class="card-title">Offline and private</h3>
             <p class="card-body">The content is bundled with the app, so it works without a signal. No account needed, and your notes, bookmarks and progress stay on your device.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Home Screen</span>
+          <h2 class="section-title">A widget that knows where you left off</h2>
+          <p class="section-subtitle">The streak, the week and the one thing worth reading today, without opening the app first.</p>
+        </div>
+        <div class="sr-row">
+          <div>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              The Home Screen widget leads with the streak: three days here, with the days of the week laid out and the days you studied ticked off. It is a small, honest number, and it is harder to break than a good intention.
+            </p>
+            <p style="font-size:1.0625rem;line-height:1.75;">
+              Under it sits Today's Focus. When bookmarks are waiting it says so and points you back at the topic you saved for later. Read today and Mastered sit below that, then Continue Reading and Practice take you straight back into the app at the right place.
+            </p>
+          </div>
+          <figure class="sr-widget">
+            <img src="assets/staffready/widget.webp" srcset="assets/staffready/widget-540.webp 540w, assets/staffready/widget.webp 1163w" sizes="(min-width: 900px) 420px, 88vw" width="1163" height="1202" loading="lazy" alt="The StaffReady Home Screen widget: a three day streak with the week's days ticked off, a Today's Focus card about saved bookmarks, Read today and Mastered counters, and Continue Reading and Practice buttons." />
+            <figcaption>The widget: streak and week dots, Today's Focus, Read today and Mastered, and the two buttons back into the app.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
